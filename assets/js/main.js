@@ -630,7 +630,8 @@
     { title: 'Playbooks & Presentations', sub: 'Interactive HTML slide decks & AI prompt libraries', badge: 'Page', route: 'playbooks' },
     { title: 'Links & Networking Hub', sub: 'Connect on LinkedIn, Save Contact, Copy Email & QR', badge: 'Page', route: 'links' },
     { title: 'Contact', sub: 'Leadership, speaking, AI systems or strategy exchange', badge: 'Page', route: 'contact' },
-    { title: 'Playbook 01: Fix Your LinkedIn Profile in 15 Steps', sub: '12 interactive slides, 15-point checklist & 5 AI prompts', badge: 'Playbook', url: '/playbooks/linkedin-profile-playbook/' },
+    { title: 'Personal AI 101', sub: 'Building a Personal AI Intelligence Layer with Antigravity (21 slides & starter repo)', badge: 'Playbook', url: '/playbooks/personal-ai-101/' },
+    { title: 'LinkedIn 101', sub: 'How to Fix Your LinkedIn Profile (15 steps, 12 slides & 5 AI prompts)', badge: 'Playbook', url: '/playbooks/linkedin-101/' },
     { title: 'Amazon Rufus Rollout (Project Page)', sub: 'Zero-to-one rollout of Amazon Rufus AI to US childcare sellers', badge: 'Transformation', url: '/work/amazon-rufus-rollout/' },
     { title: 'ACCA Onboarding Redesign (Project Page)', sub: 'Eight-week new-hire programme rebuilt into four; QA 60 to 85+', badge: 'Transformation', url: '/work/onboarding-redesign/' },
     { title: 'Google Think Travel (Project Page)', sub: 'Google India flagship summit for travel & hospitality leaders', badge: 'Event', url: '/work/think-travel-2026/' },
@@ -1696,7 +1697,7 @@
       const graphCta = document.querySelector('#home-area-of-work .sf-section-ghost-link[href="/work/"]');
       console.assert(JSON.stringify(statValues) === JSON.stringify(['100+', '6+', '50+']), 'Hero stats mismatch', statValues);
       console.assert(homeServicesCount === 3, 'Homepage How I Can Help must have 3 bento cards', homeServicesCount);
-      console.assert(homePlaybookSlides === 1, 'Homepage Playbooks section must have 1 real playbook row', homePlaybookSlides);
+      console.assert(homePlaybookSlides === 2, 'Homepage Playbooks section must have 2 real playbook rows', homePlaybookSlides);
       console.assert(homeTestimonialsCount === 4, 'Homepage Testimonials must have 4 primary cards in marquee', homeTestimonialsCount);
       console.assert(Boolean(graphCanvas) && Boolean(graphCta) && Array.isArray(window.WORK_GRAPH_PROJECTS) && window.WORK_GRAPH_PROJECTS.length === 5, 'Homepage Area of Work knowledge graph and View all work CTA must exist');
       console.assert(!document.querySelector('#view-home .sf-section-eyebrow, #view-home .sf-service-tags, #view-home .sf-work-badge-copper'), 'Zero AI-slop eyebrow or tag chips on homepage');

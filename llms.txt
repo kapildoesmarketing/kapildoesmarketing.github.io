@@ -26,7 +26,8 @@
 
 ## Interactive Playbooks
 
-- [Playbook 01: How to Fix Your LinkedIn Profile in 15 Steps](https://kapilpidhwani.in/playbooks/linkedin-profile-playbook/): 12-slide interactive HTML presentation featuring a 15-point LinkedIn profile audit checklist, 6-part banner framework, 15-word headline formula, About Me story structure, Featured section blueprint and 5 ready-to-copy AI prompts.
+- [Personal AI 101](https://kapilpidhwani.in/playbooks/personal-ai-101/) (Updated Dec 18, 2026): Building a Personal AI Intelligence Layer with Antigravity. Blog-style playbook plus 21-slide interactive HTML deck covering the 5 levels of AI use, plug-and-play agents vs. Antigravity, 4 alternatives (Codex, Claude Code, OpenCode + OpenRouter, Cursor), 3 public skills, flexible memory (Notion, Google Sheets, local .md files, Airtable), delegation lanes, guardrails, and the `personal-ai-starter` repo.
+- [LinkedIn 101](https://kapilpidhwani.in/playbooks/linkedin-101/) (Updated Dec 18, 2026): How to Fix Your LinkedIn Profile. Blog-style guide plus 12-slide interactive HTML deck featuring a 15-point audit checklist, 6-part banner framework, 15-word headline formula, About Me story template, Featured section blueprint, and 5 copy-paste AI prompts.
 
 ## Career Highlights & Verified Outcomes
 

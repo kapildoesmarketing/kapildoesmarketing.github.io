@@ -1,0 +1,2248 @@
+<!DOCTYPE html>
+<html lang="en" data-sf-theme="dark" class="pb-page">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PXGGS4FV');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal AI 101: Building a Personal AI Intelligence Layer with Antigravity | Kapil Pidhwani</title>
+  <meta name="description" content="Build a Personal AI System with Google Antigravity, flexible memory (Notion, Google Sheets, or local .md files), delegation lanes, a starter repo, and a 21-slide HTML deck.">
+  <meta name="author" content="Kapil Pidhwani">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://kapilpidhwani.in/playbooks/personal-ai-101/">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <meta name="theme-color" content="#090909">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="text/markdown" href="https://kapilpidhwani.in/llms.txt" title="LLM Context">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Kapil Pidhwani">
+  <meta property="og:title" content="Personal AI 101: Building a Personal AI Intelligence Layer with Antigravity | Kapil Pidhwani">
+  <meta property="og:description" content="Build a Personal AI System with Google Antigravity, flexible memory (Notion, Google Sheets, or local .md files), delegation lanes, a starter repo, and a 21-slide HTML deck.">
+  <meta property="og:url" content="https://kapilpidhwani.in/playbooks/personal-ai-101/">
+  <meta property="og:image" content="https://kapilpidhwani.in/assets/images/og-personal-ai-101.png">
+  <meta property="og:image:alt" content="Personal AI 101 - Building a Personal AI Intelligence Layer with Antigravity">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Personal AI 101: Building a Personal AI Intelligence Layer with Antigravity | Kapil Pidhwani">
+  <meta name="twitter:description" content="Build a Personal AI System with Google Antigravity, flexible memory (Notion, Google Sheets, or local .md files), delegation lanes, a starter repo, and a 21-slide HTML deck.">
+  <meta name="twitter:image" content="https://kapilpidhwani.in/assets/images/og-personal-ai-101.png">
+
+  <script type="application/ld+json" id="sf-schema-jsonld">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://kapilpidhwani.in/#website",
+      "url": "https://kapilpidhwani.in/",
+      "name": "Kapil Pidhwani",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://kapilpidhwani.in/#person"
+      }
+    },
+    {
+      "@type": [
+        "TechArticle",
+        "WebPage"
+      ],
+      "@id": "https://kapilpidhwani.in/playbooks/personal-ai-101/#webpage",
+      "url": "https://kapilpidhwani.in/playbooks/personal-ai-101/",
+      "name": "Personal AI 101: Building a Personal AI Intelligence Layer with Antigravity | Kapil Pidhwani",
+      "headline": "Personal AI 101: Building a Personal AI Intelligence Layer with Antigravity",
+      "description": "Build a Personal AI System with Google Antigravity, flexible memory (Notion, Google Sheets, or local .md files), delegation lanes, a starter repo, and a 21-slide HTML deck.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "keywords": [
+        "Personal AI 101",
+        "Google Antigravity",
+        "Personal AI System",
+        "Antigravity App",
+        "Antigravity CLI",
+        "Antigravity IDE",
+        "Antigravity SDK",
+        "personal-ai-starter",
+        "AI For All 2.0"
+      ],
+      "author": {
+        "@id": "https://kapilpidhwani.in/#person"
+      },
+      "isPartOf": {
+        "@id": "https://kapilpidhwani.in/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://kapilpidhwani.in/playbooks/personal-ai-101/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kapilpidhwani.in/#person",
+      "name": "Kapil Pidhwani",
+      "url": "https://kapilpidhwani.in/",
+      "image": "https://kapilpidhwani.in/assets/images/kapil-pidhwani.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/kapilpidhwani/",
+        "https://github.com/kapildoesmarketing"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kapilpidhwani.in/playbooks/personal-ai-101/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://kapilpidhwani.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Playbooks",
+          "item": "https://kapilpidhwani.in/playbooks/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Personal AI 101",
+          "item": "https://kapilpidhwani.in/playbooks/personal-ai-101/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600&family=Inter:opsz,wght@14..32,400;14..32,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/playbook.css">
+</head>
+<body>
+  <div class="pb-progress-track" aria-hidden="true"><div class="pb-progress-fill"></div></div>
+  <i class="sf-cursor-light" aria-hidden="true"></i>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PXGGS4FV"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <div class="sf-page-wrapper">
+    <!-- =========================================================
+         LEFT SIDEBAR (Exact Sidefolio 260px Desktop Layout)
+         ========================================================= -->
+    <aside class="sf-sidebar" aria-label="Navigation">
+
+      <!-- 1. PROFILE TRAY -->
+      <div class="sf-tray sf-profile-tray" data-framer-name="Profile">
+        <div class="sf-panel sf-profile-panel" data-framer-name="Panel">
+          <a href="/" class="sf-identity-link" data-nav-trigger="home">
+            <div class="sf-avatar">
+              <img src="/assets/images/kapil-pidhwani.jpg" alt="Portrait of Kapil Pidhwani" width="40" height="40">
+            </div>
+            <div class="sf-identity-copy">
+              <p class="sf-text-15 sf-color-primary">Kapil Pidhwani</p>
+              <p class="sf-text-13 sf-color-secondary">Strategy, BizOps &amp; AI</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- 2. MENU AREA (Main Tray + Connect Tray) -->
+      <div class="sf-menu" data-framer-name="Menu">
+        <div class="sf-links-area" data-framer-name="Links Area">
+          <div class="sf-links" data-framer-name="Links">
+
+            <!-- MAIN TRAY (Home, About, Work, Links, Playbooks) -->
+            <nav class="sf-tray" data-framer-name="Main" aria-label="Main">
+              <div class="sf-strip">
+                <p class="sf-text-12 sf-color-secondary">Main</p>
+              </div>
+              <div class="sf-panel sf-nav-panel">
+                <!-- Home (Active) -->
+                <a href="/" class="sf-nav-link" data-nav-item data-nav-route="home">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 0 7 L 9 0 L 18 7 L 18 18 C 18 19.105 17.105 20 16 20 L 2 20 C 0.895 20 0 19.105 0 18 Z" transform="translate(3 2)"/>
+                      <path d="M 0 10 L 0 0 L 6 0 L 6 10" transform="translate(9 12)"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">Home</span>
+                </a>
+
+                <!-- About -->
+                <a href="/about/" class="sf-nav-link" data-nav-item data-nav-route="about">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 16 6 L 16 4 C 16 1.791 14.209 0 12 0 L 4 0 C 1.791 0 0 1.791 0 4 L 0 6" transform="translate(4 15)"/>
+                      <path d="M 0 4 C 0 1.791 1.791 0 4 0 C 6.209 0 8 1.791 8 4 C 8 6.209 6.209 8 4 8 C 1.791 8 0 6.209 0 4 Z" transform="translate(8 3)"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">About</span>
+                </a>
+
+                <!-- Work -->
+                <a href="/work/" class="sf-nav-link" data-nav-item data-nav-route="work">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 2 0 L 18 0 C 19.105 0 20 0.895 20 2 L 20 12 C 20 13.105 19.105 14 18 14 L 2 14 C 0.895 14 0 13.105 0 12 L 0 2 C 0 0.895 0.895 0 2 0 Z" transform="translate(2 7)"/>
+                      <path d="M 8 18 L 8 2 C 8 0.895 7.105 0 6 0 L 2 0 C 0.895 0 0 0.895 0 2 L 0 18" transform="translate(8 3)"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">Work</span>
+                </a>
+
+                <!-- Playbooks (HTML Presentations) -->
+                <a href="/playbooks/" class="sf-nav-link is-active" data-nav-item data-nav-route="playbooks">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 9 0 L 2 0 C 0.895 0 0 0.895 0 2 L 0 16 C 0 17.105 0.895 18 2 18 L 16 18 C 17.105 18 18 17.105 18 16 L 18 9" transform="translate(2 4)"/>
+                      <path d="M 10.5 0.621 C 11.328 -0.207 12.672 -0.207 13.5 0.621 C 14.328 1.45 14.328 2.793 13.5 3.621 L 4 13.121 L 0 14.121 L 1 10.121 Z" transform="translate(8 1.879)"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">Playbooks</span>
+                </a>
+
+                <!-- Links -->
+                <a href="/links/" class="sf-nav-link" data-nav-item data-nav-route="links">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">Links</span>
+                </a>
+
+                <!-- Contact (bottom tab bar only; desktop shows it in the Connect tray) -->
+                <a href="/contact/" class="sf-nav-link sf-nav-mobile-only" data-nav-item data-nav-route="contact">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 2 0 L 18 0 C 19.1 0 20 0.9 20 2 L 20 14 C 20 15.1 19.1 16 18 16 L 2 16 C 0.9 16 0 15.1 0 14 L 0 2 C 0 0.9 0.9 0 2 0 Z" transform="translate(2 4)"/>
+                      <path d="M 20 0 L 10 7 L 0 0" transform="translate(2 6)"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">Contact</span>
+                </a>
+              </div>
+            </nav>
+
+            <!-- CONNECT TRAY (Contact, LinkedIn, GitHub) -->
+            <div class="sf-tray" data-framer-name="Connect">
+              <div class="sf-strip">
+                <p class="sf-text-12 sf-color-secondary">Connect</p>
+              </div>
+              <div class="sf-panel sf-nav-panel">
+                <!-- Contact -->
+                <a href="/contact/" class="sf-nav-link" data-nav-item data-nav-route="contact">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 2 0 L 18 0 C 19.1 0 20 0.9 20 2 L 20 14 C 20 15.1 19.1 16 18 16 L 2 16 C 0.9 16 0 15.1 0 14 L 0 2 C 0 0.9 0.9 0 2 0 Z" transform="translate(2 4)"/>
+                      <path d="M 20 0 L 10 7 L 0 0" transform="translate(2 6)"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">Contact</span>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/kapilpidhwani/" target="_blank" rel="noopener noreferrer" class="sf-nav-link">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">LinkedIn</span>
+                  <span class="sf-ext-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 0 10 L 10 0" transform="translate(7 7)"/>
+                      <path d="M 0 0 L 10 0 L 10 10" transform="translate(7 7)"/>
+                    </svg>
+                  </span>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/kapildoesmarketing" target="_blank" rel="noopener noreferrer" class="sf-nav-link">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">GitHub</span>
+                  <span class="sf-ext-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 0 10 L 10 0" transform="translate(7 7)"/>
+                      <path d="M 0 0 L 10 0 L 10 10" transform="translate(7 7)"/>
+                    </svg>
+                  </span>
+                </a>
+
+                <!-- Ask Google AI -->
+                <a href="https://www.google.com/search?q=who+is+%22kapil+pidhwani%22&amp;udm=50&amp;hl=en&amp;arv=1" target="_blank" rel="noopener noreferrer" class="sf-nav-link">
+                  <span class="sf-nav-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 3c.5 4.2 2.3 6 6.5 6.5-4.2.5-6 2.3-6.5 6.5-.5-4.2-2.3-6-6.5-6.5 4.2-.5 6-2.3 6.5-6.5Z"/>
+                      <path d="M19 15c.25 1.8 1.1 2.65 2.9 2.9-1.8.25-2.65 1.1-2.9 2.9-.25-1.8-1.1-2.65-2.9-2.9 1.8-.25 2.65-1.1 2.9-2.9Z"/>
+                    </svg>
+                  </span>
+                  <span class="sf-text-15 sf-nav-label">Ask Google AI</span>
+                  <span class="sf-ext-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M 0 10 L 10 0" transform="translate(7 7)"/>
+                      <path d="M 0 0 L 10 0 L 10 10" transform="translate(7 7)"/>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. ACTIONS TRAY (Search Panel) -->
+      <div class="sf-tray sf-actions-tray" data-framer-name="Actions">
+        <div class="sf-panel sf-actions-panel" data-framer-name="Panel">
+          <button type="button" class="sf-search-field" data-open-search aria-label="Search (Shortcut S)">
+            <span class="sf-search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M 0 8 C 0 3.582 3.582 0 8 0 C 12.418 0 16 3.582 16 8 C 16 12.418 12.418 16 8 16 C 3.582 16 0 12.418 0 8 Z" transform="translate(3 3)"/>
+                <path d="M 4.35 4.35 L 0 0" transform="translate(16.65 16.65)"/>
+              </svg>
+            </span>
+            <span class="sf-text-13 sf-color-secondary sf-search-label">Search</span>
+            <span class="sf-search-shortcut">
+              <span class="sf-text-12 sf-color-primary">S</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- RIGHT MAIN WINDOW -->
+    <div class="sf-window" id="top" data-framer-name="Window">
+      <main class="sf-main" id="main-content">
+        <div class="sf-page-view pb-page-view" id="view-subpage" data-page-view="subpage">
+          <svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden;">
+  <defs>
+    <marker id="pb-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1.5 L9 5 L0 8.5 z" fill="#767680"/>
+    </marker>
+    <marker id="pb-arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1.5 L9 5 L0 8.5 z" fill="#f7f7f7"/>
+    </marker>
+    <marker id="pb-arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1.5 L9 5 L0 8.5 z" fill="#7fb389"/>
+    </marker>
+    <marker id="pb-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1.5 L9 5 L0 8.5 z" fill="#e2a452"/>
+    </marker>
+  </defs>
+</svg>
+          <header class="pb-hero">
+            <nav class="pb-breadcrumb" aria-label="Breadcrumb">
+              <a href="/playbooks/"><i class="ph ph-arrow-left" aria-hidden="true"></i><span>Playbooks</span></a>
+              <span class="pb-breadcrumb-sep" aria-hidden="true">/</span>
+              <span>Personal AI 101</span>
+            </nav>
+            <div class="pb-hero-copy">
+              <h1 class="pb-h1">Personal AI 101</h1>
+              <p class="pb-subtitle">Building a Personal AI Intelligence Layer with Antigravity</p>
+            </div>
+            <div class="pb-hero-bar">
+              <div class="pb-byline">
+                <span><strong>Playbook 02</strong></span>
+                <span class="pb-byline-dot" aria-hidden="true"></span>
+                <span>4 min read</span>
+                <span class="pb-byline-dot" aria-hidden="true"></span>
+                <span>21 slides</span>
+                <span class="pb-byline-dot" aria-hidden="true"></span>
+                <span>Updated <time datetime="2026-12-18">Dec 18, 2026</time></span>
+              </div>
+              <div class="pb-hero-actions">
+                <a href="#slides" class="pb-btn pb-btn-compact">
+                  <i class="ph ph-slideshow" aria-hidden="true"></i>
+                  <span>Jump to slides</span>
+                </a>
+                <button type="button" class="pb-btn pb-btn-primary pb-btn-compact" data-open-deck-fullscreen data-start-slide="0">
+                  <i class="ph ph-play" aria-hidden="true"></i>
+                  <span>Present deck</span>
+                  <span class="pb-kbd-only"><span class="pb-kbd">F</span></span>
+                </button>
+              </div>
+            </div>
+          </header>
+
+          <div class="pb-layout">
+            <article class="pb-article">
+              <details class="pb-toc-mobile"><summary><span>On this page</span><i class="ph ph-caret-down" aria-hidden="true"></i></summary><ul class="pb-toc-mobile-list"><li><a href="#summary">Start here</a></li>
+<li><a href="#shift">The big shift</a></li>
+<li><a href="#how-it-works">How it works</a></li>
+<li><a href="#data-model">Streams and hub</a></li>
+<li><a href="#setup">10-minute setup</a></li>
+<li><a href="#workflows">Daily use and safety</a></li>
+<li><a href="#slides">Presentation deck</a></li></ul></details>
+
+              <section class="pb-section" id="summary">
+                <div class="pb-sec-head">
+                  <span class="pb-sec-num">00</span>
+                  <h2 class="pb-h2">Start here</h2>
+                </div>
+                <p class="pb-p">This guide helps you turn Google Antigravity into a simple <strong>Personal AI System</strong>. It connects to your tasks, remembers your projects, and cuts daily clutter. You do not need to be a coder to set it up.</p>
+                <ol class="pb-hairline-list">
+                  <li><span class="pb-hl-num">01</span><p><strong>Learn the 4 parts.</strong> See why a real system beats a chat box that forgets everything tomorrow.</p></li>
+                  <li><span class="pb-hl-num">02</span><p><strong>Use any note tool.</strong> Keep one task list in Notion, Google Sheets, or local <code>.md</code> files.</p></li>
+                  <li><span class="pb-hl-num">03</span><p><strong>Copy the starter kit.</strong> Open <a class="pb-link-inline" href="https://github.com/kapildoesmarketing/personal-ai-starter" target="_blank" rel="noopener">personal-ai-starter</a> and answer 4 quick setup questions.</p></li>
+                </ol>
+                <p class="pb-note">Built for <strong>AI For All 2.0</strong> (Saturday, December 19, 2026), organized by Tech4hack at Microsoft Office, Gurugram (venue partner only).</p>
+              </section>
+
+              <section class="pb-section" id="shift">
+                <div class="pb-sec-head">
+                  <span class="pb-sec-num">01</span>
+                  <h2 class="pb-h2">The big shift</h2>
+                </div>
+                <p class="pb-p">Students juggle classes, exams, and internships. Working pros juggle emails, meetings, and deadlines. Side projects and group chats pull on the same brain. Tracking your own work takes more energy than doing it.</p>
+                <p class="pb-p">Most people stop at copy-paste chat boxes. Even coders use AI tools only to write code. Today we move to the top two steps: rules, timers, and a full system.</p>
+                <figure class="pb-fig"><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="blog-s03-t blog-s03-d" fill="none"><title id="blog-s03-t">Five levels of using AI</title><desc id="blog-s03-d">Ascending five-step staircase from L1 Chatbot and L2 Copilot, through L3 Agent, up to L4 Autopilot and L5 AI System.</desc>
+        <!-- Baseline -->
+        <line x1="36" y1="316" x2="924" y2="316" stroke="#52525a" stroke-width="1.5"/>
+
+        <!-- L1 -->
+        <rect x="48" y="232" width="160" height="84" rx="10" fill="#121213" stroke="#303036" stroke-width="1.25"/>
+        <text x="128" y="264" text-anchor="middle" font-size="13" fill="#92929b" class="m">L1</text>
+        <text x="128" y="286" text-anchor="middle" font-size="19" font-weight="500" fill="#f7f7f7">Chatbot</text>
+        <text x="128" y="306" text-anchor="middle" font-size="13.5" fill="#92929b">Copy-paste</text>
+
+        <!-- L2 -->
+        <rect x="224" y="188" width="160" height="128" rx="10" fill="#121213" stroke="#303036" stroke-width="1.25"/>
+        <text x="304" y="220" text-anchor="middle" font-size="13" fill="#92929b" class="m">L2</text>
+        <text x="304" y="244" text-anchor="middle" font-size="19" font-weight="500" fill="#f7f7f7">Copilot</text>
+        <text x="304" y="266" text-anchor="middle" font-size="13.5" fill="#92929b">Inline help</text>
+
+        <!-- L3 -->
+        <rect x="400" y="140" width="160" height="176" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="172" text-anchor="middle" font-size="13" fill="#b8b8c0" class="m">L3</text>
+        <text x="480" y="196" text-anchor="middle" font-size="19" font-weight="500" fill="#f7f7f7">Agent</text>
+        <text x="480" y="218" text-anchor="middle" font-size="13.5" fill="#b8b8c0">Coding and tasks</text>
+
+        <!-- Callout above L3 -->
+        <text x="480" y="88" text-anchor="middle" font-size="15" fill="#b8b8c0">Used only for code</text>
+        <line x1="480" y1="98" x2="480" y2="132" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+
+        <!-- L4 -->
+        <rect x="576" y="92" width="160" height="224" rx="10" fill="#16241a" stroke="#7fb389" stroke-width="1.5"/>
+        <text x="656" y="124" text-anchor="middle" font-size="13" fill="#7fb389" class="m">L4</text>
+        <text x="656" y="148" text-anchor="middle" font-size="19" font-weight="500" fill="#f7f7f7">Autopilot</text>
+        <text x="656" y="170" text-anchor="middle" font-size="13.5" fill="#a7d6b0">Rules and clock</text>
+
+        <!-- L5 -->
+        <rect x="752" y="44" width="160" height="272" rx="10" fill="#16241a" stroke="#7fb389" stroke-width="2"/>
+        <text x="832" y="78" text-anchor="middle" font-size="13" fill="#7fb389" class="m">L5</text>
+        <text x="832" y="102" text-anchor="middle" font-size="19" font-weight="500" fill="#a7d6b0">AI System</text>
+        <text x="832" y="124" text-anchor="middle" font-size="13.5" fill="#b8b8c0">Life workflow</text>
+
+        <!-- Brackets -->
+        <path d="M 52 328 V 338 H 380 V 328" stroke="#52525a" stroke-width="1.5"/>
+        <text x="216" y="362" text-anchor="middle" font-size="15.5" fill="#92929b">Most people stop here</text>
+
+        <path d="M 580 328 V 338 H 908 V 328" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="744" y="362" text-anchor="middle" font-size="16" font-weight="500" fill="#a7d6b0">Today's session</text>
+        </svg></div></figure>
+                <p class="pb-p" style="margin-top:22px;">If you tried to organize your life with AI before, it probably stalled for one of three reasons:</p>
+                <ol class="pb-hairline-list">
+                  <li><span class="pb-hl-num">01</span><p><strong>Too many lists.</strong> Four separate to-do pages break after week two.</p></li>
+                  <li><span class="pb-hl-num">02</span><p><strong>Fresh chat tabs.</strong> Re-explaining your week every morning feels exhausting.</p></li>
+                  <li><span class="pb-hl-num">03</span><p><strong>No clear boundary.</strong> Asking AI to "fix my life" leads to messy guesses.</p></li>
+                </ol>
+              </section>
+
+              <section class="pb-section" id="how-it-works">
+                <div class="pb-sec-head">
+                  <span class="pb-sec-num">02</span>
+                  <h2 class="pb-h2">How it works</h2>
+                </div>
+                <p class="pb-p">Think of a normal chatbot as a smart stranger behind glass. Give it four simple pieces to make it yours:</p>
+                <div class="pb-grid-sheet">
+                  <div class="pb-grid-cell">
+                    <span class="pb-cell-num">01 &middot; Memory</span>
+                    <h3 class="pb-h3">Where notes live</h3>
+                    <p class="pb-cell-desc">Notion, Google Sheets, Airtable, or local <code>.md</code> files kept right on your laptop.</p>
+                  </div>
+                  <div class="pb-grid-cell">
+                    <span class="pb-cell-num">02 &middot; Hands</span>
+                    <h3 class="pb-h3">Link to your apps</h3>
+                    <p class="pb-cell-desc">A plug-in called MCP acts like USB-C. It lets AI read and update your tools safely.</p>
+                  </div>
+                  <div class="pb-grid-cell">
+                    <span class="pb-cell-num">03 &middot; Handbook</span>
+                    <h3 class="pb-h3">Your rules</h3>
+                    <p class="pb-cell-desc">A short text file named <code>SKILL.md</code>. Write a habit once; the AI reads it only when needed.</p>
+                  </div>
+                  <div class="pb-grid-cell">
+                    <span class="pb-cell-num">04 &middot; Clock</span>
+                    <h3 class="pb-h3">A repeating timer</h3>
+                    <p class="pb-cell-desc">Use <code>/automation</code> to run a check at 9:00 AM without clicking run yourself.</p>
+                  </div>
+                </div>
+                <p class="pb-p" style="margin-top:26px;"><strong>Easy agents vs. full control.</strong> Plug-and-play agents like <strong>Google Minis</strong>, <strong>ChatGPT Dots</strong>, <strong>Claude Duet</strong>, and <strong>Grokbot</strong> need little setup, though they come heavily pre-configured so it is harder to see what runs behind the scenes. When you want full control, build on <strong>Google Antigravity</strong> (4 options: <strong>App</strong>, <strong>CLI</strong>, <strong>IDE</strong>, and <strong>SDK</strong>; use <strong>Antigravity App</strong> for this project), or pick an alternative like <strong>Codex</strong>, <strong>Claude Code</strong>, <strong>OpenCode + OpenRouter</strong>, or <strong>Cursor</strong>.</p>
+                <div class="pb-table-wrap">
+                  <table class="pb-table">
+                    <thead>
+                      <tr>
+                        <th></th>
+                        <th>OpenClaw</th>
+                        <th>Antigravity</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>Setup and care</strong></td><td>You maintain it yourself.</td><td>Ready out of the box.</td></tr>
+                      <tr><td><strong>Updates</strong></td><td>Manual updates.</td><td>Updates arrive directly.</td></tr>
+                      <tr><td><strong>Where it runs</strong></td><td>Your laptop or own server.</td><td>Your laptop (keep it awake for timers).</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+
+              <section class="pb-section" id="data-model">
+                <div class="pb-sec-head">
+                  <span class="pb-sec-num">03</span>
+                  <h2 class="pb-h2">Five streams and one hub</h2>
+                </div>
+                <p class="pb-p">Before touching a tool, split your week into 3 to 5 buckets. Above 6, most people stop checking them.</p>
+                <ol class="pb-hairline-list">
+                  <li><span class="pb-hl-num">01</span><p><strong>Inbox.</strong> Emails and chats waiting for a reply.</p></li>
+                  <li><span class="pb-hl-num">02</span><p><strong>Projects.</strong> Assignments, work tasks, and side builds.</p></li>
+                  <li><span class="pb-hl-num">03</span><p><strong>Growth.</strong> Readings, courses, and new skills.</p></li>
+                  <li><span class="pb-hl-num">04</span><p><strong>People.</strong> Mentors, teammates, and follow-ups.</p></li>
+                  <li><span class="pb-hl-num">05</span><p><strong>Opportunities.</strong> Events, hackathons, and roles.</p></li>
+                </ol>
+                <p class="pb-p" style="margin-top:24px;">Put every action item inside <strong>one</strong> <code>Tasks</code> table. Start with Tasks and Projects only. Click any node below to see what you can add later.</p>
+                <div class="pb-hub-wrap">
+                  <div class="pb-hub-canvas" data-pb-hub role="region" aria-label="Memory hub diagram">
+                    <svg class="pb-hub-svg" aria-hidden="true"></svg>
+                    <div class="pb-hub-grid">
+                      <div class="pb-hub-row-top">
+                        <button type="button" class="pb-hub-node" data-node-id="projects" data-slot="top-left" data-mob-slot="top-left" data-node-title="Projects (On/Off switches)" data-node-desc="Set each project or routine to Active, Paused, or Done. Add an end date for short-term work.">
+                          <i class="ph ph-folder-simple" aria-hidden="true"></i><span>Projects</span>
+                        </button>
+                        <button type="button" class="pb-hub-node" data-node-id="people" data-slot="top-right" data-mob-slot="top-mid" data-node-title="People" data-node-desc="Names, short context, and the last time you spoke.">
+                          <i class="ph ph-users" aria-hidden="true"></i><span>People</span>
+                        </button>
+                        <button type="button" class="pb-hub-node pb-hub-mob-only" data-node-id="ideas" data-mob-slot="top-right" data-node-title="Ideas" data-node-desc="Quick sparks. Turn only the best ones into real Projects.">
+                          <i class="ph ph-lightbulb" aria-hidden="true"></i><span>Ideas</span>
+                        </button>
+                      </div>
+                      <div class="pb-hub-slot-left">
+                        <button type="button" class="pb-hub-node" data-node-id="conversations" data-slot="left" data-node-title="Chats" data-node-desc="Short notes from a call or meeting, linked to the next task.">
+                          <i class="ph ph-chat-text" aria-hidden="true"></i><span>Chats</span>
+                        </button>
+                      </div>
+                      <div class="pb-hub-slot-center">
+                        <div class="pb-hub-center-wrap">
+                          <span class="pb-hub-halo" aria-hidden="true"></span>
+                          <button type="button" class="pb-hub-center" data-node-id="tasks" data-node-title="Tasks (single hub)" data-node-desc="Every action lives here with its stream, tag, status, priority, and due date.">
+                            <i class="ph ph-check-square" aria-hidden="true"></i>
+                            <strong>Tasks</strong>
+                            <span>Single hub</span>
+                          </button>
+                        </div>
+                      </div>
+                      <div class="pb-hub-slot-right">
+                        <button type="button" class="pb-hub-node" data-node-id="events" data-slot="right" data-node-title="Events" data-node-desc="Workshops and deadlines. Keep 1 row per weekly series, not 30 copies.">
+                          <i class="ph ph-calendar-blank" aria-hidden="true"></i><span>Events</span>
+                        </button>
+                      </div>
+                      <div class="pb-hub-row-bottom">
+                        <button type="button" class="pb-hub-node pb-hub-mob-only" data-node-id="events" data-mob-slot="mob-bot-1" data-node-title="Events" data-node-desc="Workshops and deadlines. Keep 1 row per weekly series, not 30 copies.">
+                          <i class="ph ph-calendar-blank" aria-hidden="true"></i><span>Events</span>
+                        </button>
+                        <button type="button" class="pb-hub-node pb-hub-mob-only" data-node-id="conversations" data-mob-slot="mob-bot-2" data-node-title="Chats" data-node-desc="Short notes from a call or meeting, linked to the next task.">
+                          <i class="ph ph-chat-text" aria-hidden="true"></i><span>Chats</span>
+                        </button>
+                        <button type="button" class="pb-hub-node pb-hub-desk-only" data-node-id="ideas" data-slot="bot-left" data-node-title="Ideas" data-node-desc="Quick sparks. Turn only the best ones into real Projects.">
+                          <i class="ph ph-lightbulb" aria-hidden="true"></i><span>Ideas</span>
+                        </button>
+                        <button type="button" class="pb-hub-node" data-node-id="learnings" data-slot="bot-mid" data-mob-slot="mob-bot-3" data-node-title="Learnings" data-node-desc="Short 5-part notes written plain enough for a stranger to read.">
+                          <i class="ph ph-book-open" aria-hidden="true"></i><span>Learnings</span>
+                        </button>
+                        <button type="button" class="pb-hub-node" data-node-id="courses" data-slot="bot-right" data-mob-slot="mob-bot-4" data-node-title="Dismissed" data-node-desc="Items you said no to, so your AI stops bringing them back.">
+                          <i class="ph ph-prohibit" aria-hidden="true"></i><span>Dismissed</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pb-hub-caption" data-pb-hub-caption aria-live="polite">
+                    <strong>Tasks (center hub)</strong>
+                    <span>Hover or select any node to trace its link into Tasks.</span>
+                  </div>
+                </div>
+                <p class="pb-note">Using Notion? Its API cannot build saved Board or Calendar views. Click and save those views once by hand.</p>
+              </section>
+
+              <section class="pb-section" id="setup">
+                <div class="pb-sec-head">
+                  <span class="pb-sec-num">04</span>
+                  <h2 class="pb-h2">Set it up in 10 minutes</h2>
+                </div>
+                <p class="pb-p">You do not have to build from a blank screen. Copy my starter folder (<a class="pb-link-inline" href="https://github.com/kapildoesmarketing/personal-ai-starter" target="_blank" rel="noopener">personal-ai-starter</a>). It asks 4 short questions about your role, streams, active projects, and tool choice, then builds your board.</p>
+                <div class="pb-steps">
+                  <div class="pb-step">
+                    <div class="pb-step-head">
+                      <span class="pb-step-badge">1</span>
+                      <h3 class="pb-h3">Install Antigravity</h3>
+                    </div>
+                    <p class="pb-p">Install <strong>Antigravity App</strong> (white icon, recommended for this project), or use the terminal CLI if you prefer.</p>
+                    <div class="pb-tabs" data-pb-tabs>
+                      <div class="pb-tablist" role="tablist" aria-label="Antigravity install method">
+                        <button type="button" class="pb-tab" role="tab" id="tab-os-app" aria-controls="panel-os-app" aria-selected="true">Antigravity App</button>
+                        <button type="button" class="pb-tab" role="tab" id="tab-os-mac" aria-controls="panel-os-mac" aria-selected="false" tabindex="-1">CLI (Mac / Linux)</button>
+                        <button type="button" class="pb-tab" role="tab" id="tab-os-win" aria-controls="panel-os-win" aria-selected="false" tabindex="-1">CLI (Windows)</button>
+                      </div>
+                      <div class="pb-tabpanel" role="tabpanel" id="panel-os-app" aria-labelledby="tab-os-app">
+                        <div class="pb-code-card" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px;flex-wrap:wrap;">
+                          <div style="display:flex;align-items:center;gap:14px;min-width:0;">
+                            <img src="/assets/images/antigravity-app-icon.png" alt="Google Antigravity App white icon" width="44" height="44" style="border-radius:10px;flex-shrink:0;">
+                            <div style="min-width:0;">
+                              <div style="font-size:15px;font-weight:500;color:var(--pb-ink);">Google Antigravity App</div>
+                              <div style="font-size:13.5px;color:var(--pb-ink-3);">Download the white icon for macOS, Windows, or Linux.</div>
+                            </div>
+                          </div>
+                          <a href="https://antigravity.google/download" target="_blank" rel="noopener" class="pb-btn pb-btn-primary pb-btn-compact">
+                            <i class="ph ph-download-simple" aria-hidden="true"></i>
+                            <span>Download App</span>
+                          </a>
+                        </div>
+                      </div>
+                      <div class="pb-tabpanel" role="tabpanel" id="panel-os-mac" aria-labelledby="tab-os-mac" hidden>
+                        <div class="pb-code-card">
+                          <div class="pb-code-head"><span class="pb-code-label">Terminal</span><button type="button" class="pb-copy-btn" data-copy-target="blog-install-mac"><span class="pb-ic-swap" aria-hidden="true"><i class="ph ph-copy pb-ic-copy"></i><i class="ph ph-check pb-ic-check"></i></span><span data-copy-label>Copy</span></button></div>
+                          <pre class="pb-code-pre" id="blog-install-mac">curl -fsSL https://antigravity.google/cli/install.sh | bash</pre>
+                        </div>
+                      </div>
+                      <div class="pb-tabpanel" role="tabpanel" id="panel-os-win" aria-labelledby="tab-os-win" hidden>
+                        <div class="pb-code-card">
+                          <div class="pb-code-head"><span class="pb-code-label">PowerShell</span><button type="button" class="pb-copy-btn" data-copy-target="blog-install-win"><span class="pb-ic-swap" aria-hidden="true"><i class="ph ph-copy pb-ic-copy"></i><i class="ph ph-check pb-ic-check"></i></span><span data-copy-label>Copy</span></button></div>
+                          <pre class="pb-code-pre" id="blog-install-win">irm https://antigravity.google/cli/install.ps1 | iex</pre>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="pb-step">
+                    <div class="pb-step-head">
+                      <span class="pb-step-badge">2</span>
+                      <h3 class="pb-h3">Download and open the starter repo</h3>
+                    </div>
+                    <p class="pb-p">Clone the folder below, then open <code>personal-ai-starter</code> inside Antigravity App (or run <code>agy</code> inside it).</p>
+                    <div class="pb-code-card">
+                      <div class="pb-code-head"><span class="pb-code-label">Terminal</span><button type="button" class="pb-copy-btn" data-copy-target="blog-repo-clone"><span class="pb-ic-swap" aria-hidden="true"><i class="ph ph-copy pb-ic-copy"></i><i class="ph ph-check pb-ic-check"></i></span><span data-copy-label>Copy</span></button></div>
+                      <pre class="pb-code-pre" id="blog-repo-clone">git clone https://github.com/kapildoesmarketing/personal-ai-starter.git
+cd personal-ai-starter</pre>
+                    </div>
+                  </div>
+
+                  <div class="pb-step">
+                    <div class="pb-step-head">
+                      <span class="pb-step-badge">3</span>
+                      <h3 class="pb-h3">Paste this line to begin</h3>
+                    </div>
+                    <p class="pb-p">Already use Notion? Pick Option A when asked and it maps your existing tables. Want the fastest start with no account? Pick local Markdown.</p>
+                    <div class="pb-code-card">
+                      <div class="pb-code-head"><span class="pb-code-label">Inside Antigravity</span><button type="button" class="pb-copy-btn" data-copy-target="blog-onboard-prompt"><span class="pb-ic-swap" aria-hidden="true"><i class="ph ph-copy pb-ic-copy"></i><i class="ph ph-check pb-ic-check"></i></span><span data-copy-label>Copy</span></button></div>
+                      <pre class="pb-code-pre" id="blog-onboard-prompt">Read .agents/skills/personal-ai/onboard.md and onboard me step by step.</pre>
+                    </div>
+                  </div>
+                </div>
+
+                <details class="pb-disclosure" id="skill-disclosure">
+                  <summary>
+                    <span class="pb-disclosure-left"><i class="ph ph-caret-right" aria-hidden="true"></i><span>Peek inside SKILL.md (optional)</span></span>
+                    <button type="button" class="pb-copy-btn" data-copy-target="blog-skill-template"><span class="pb-ic-swap" aria-hidden="true"><i class="ph ph-copy pb-ic-copy"></i><i class="ph ph-check pb-ic-check"></i></span><span data-copy-label>Copy file</span></button>
+                  </summary>
+                  <pre class="pb-code-pre" id="blog-skill-template" style="max-height:360px;overflow-y:auto;">---
+name: personal-ai
+description: Personal AI operating handbook for capturing tasks, running onboarding, checking what is pending, delegating @ai tasks, and reviewing active projects in Notion, Google Sheets, or local Markdown.
+---
+
+# Personal AI Operating Handbook
+
+Follow these rules whenever the user asks to capture a note, add or triage a task, check what is pending, update a project, or run onboarding.
+
+If the user has not completed setup yet (no `local/profile.md` exists), read `onboard.md` in this folder and run onboarding first.
+
+## 1. Memory backend
+
+Read `local/profile.md` to confirm which memory store the user picked:
+
+- **Notion:** Use the user&#x27;s connected Notion MCP server or existing database mapping.
+- **Google Sheets:** Read and write the `Tasks`, `Projects`, and `Dismissed` tabs.
+- **Local Markdown:** Read and write `local/tasks.md`, `local/projects.md`, and `local/dismissed.md`.
+
+Never assume a backend without reading `local/profile.md` first.
+
+## 2. Three ownership lanes
+
+Every task carries one lane based on its tag:
+
+- **`@ai` (Delegate):** Execute directly (research, summarize links, break down steps, draft notes). Preview external writes before saving.
+- **`@me` (Prepare):** Draft or organize the option, then stop. The user makes the final decision and takes the action.
+- **No tag (Private):** Strictly ignore. Never read, summarize, reprioritize, or modify untagged private items.
+
+## 3. Control plane (`Projects` table)
+
+Check the `Stage` column before running any recurring project or briefing:
+
+- **`Active`:** Include in triage and scheduled checks.
+- **`Paused`:** Skip silently without asking.
+- **`Done`:** Skip silently.
+- **`Sunset` date passed:** Remind the user once to archive or mark `Done`.
+
+## 4. Core capture and routing rules
+
+- **One hub only:** Put every actionable item inside `Tasks`. Never create duplicate task lists.
+- **Check, then question:** When a detail is missing (due date, stream, or person), ask one short question. Never guess.
+- **Preview before write:** Show the exact rows you plan to create or edit. Wait for explicit user confirmation before writing.
+- **Merge before write:** Read live state right before updating a row so you never overwrite the user&#x27;s manual edits.
+- **Memory of &quot;No&quot;:** When the user dismisses an item, append it to `Dismissed` with the date and reason. Check `Dismissed` before suggesting recurring items so they never resurface.
+- **1-ping rule:** Group daily updates into one short briefing listing top 3 priorities, overdue items, and ready drafts. Never send scattered alerts.
+
+## 5. Five hard guardrails
+
+1. **Ask before sending:** Never send an email, send a chat message, submit a form, or delete data without explicit approval.
+2. **Remember &quot;No&quot;:** Respect the `Dismissed` log on every sweep.
+3. **Merge before write:** Preserve every manual status change or note.
+4. **Code for clocks:** Use scripts or system date checks for dates, schedules, and duplicates. Use AI for judgment and drafting.
+5. **Privacy in code:** Before writing to any external tool (Notion, Sheets, email, or chat), scan the proposed text with `python3 scripts/check_privacy.py`. Stop immediately if it reports a match.
+
+## 6. Style rules
+
+- Keep task titles to 10 words or fewer.
+- Start task titles with a clear action verb.
+- Use short sentences and plain bullets.
+- Avoid filler text and jargon.</pre>
+                </details>
+
+                <h3 class="pb-h3" style="margin-top:34px;">3 free skills to try next</h3>
+                <ul class="pb-link-rows">
+                  <li>
+                    <a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener">
+                      <span class="pb-link-row-main"><strong>Ponytail</strong> Keeps AI code short and stops unnecessary bloat.</span>
+                      <span class="pb-link-row-slug">DietrichGebert/ponytail <i class="ph ph-arrow-up-right" aria-hidden="true"></i></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/latent-spaces/brag" target="_blank" rel="noopener">
+                      <span class="pb-link-row-main"><strong>Brag</strong> Turns a finished project folder into a short launch video.</span>
+                      <span class="pb-link-row-slug">latent-spaces/brag <i class="ph ph-arrow-up-right" aria-hidden="true"></i></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener">
+                      <span class="pb-link-row-main"><strong>Taste Skill</strong> Helps your websites avoid generic AI-looking designs.</span>
+                      <span class="pb-link-row-slug">Leonxlnx/taste-skill <i class="ph ph-arrow-up-right" aria-hidden="true"></i></span>
+                    </a>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="pb-section" id="workflows">
+                <div class="pb-sec-head">
+                  <span class="pb-sec-num">05</span>
+                  <h2 class="pb-h2">Daily use and 5 safety rules</h2>
+                </div>
+                <p class="pb-p">Add one tag to each task so your AI knows what to run, what to draft, and what to leave alone.</p>
+                <figure class="pb-fig"><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="blog-lanes-t blog-lanes-d" fill="none"><title id="blog-lanes-t">Three delegation lanes: @ai, @me, and No tag</title><desc id="blog-lanes-d">Three Kanban columns: @ai for tasks AI runs, @me for tasks you decide on after prep, and No tag for private items AI strictly ignores.</desc>
+        <rect x="28" y="28" width="284" height="324" rx="16" fill="#16241a" stroke="#7fb389" stroke-width="1.5"/>
+        <rect x="52" y="52" width="76" height="34" rx="8" fill="#1c1c1f" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="90" y="75" text-anchor="middle" font-size="17" font-weight="500" fill="#a7d6b0" class="m">@ai</text>
+        <text x="288" y="75" text-anchor="end" font-size="16" font-weight="500" fill="#a7d6b0">AI runs it</text>
+        <rect x="52" y="112" width="236" height="84" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="170" y="160" text-anchor="middle" font-size="19" fill="#f7f7f7">Summarize 5 links</text>
+        <rect x="52" y="216" width="236" height="84" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="170" y="264" text-anchor="middle" font-size="19" fill="#f7f7f7">Scout hackathons</text>
+
+        <rect x="338" y="28" width="284" height="324" rx="16" fill="#251e14" stroke="#e2a452" stroke-width="1.5"/>
+        <rect x="362" y="52" width="78" height="34" rx="8" fill="#1c1c1f" stroke="#e2a452" stroke-width="1.25"/>
+        <text x="401" y="75" text-anchor="middle" font-size="17" font-weight="500" fill="#efc07d" class="m">@me</text>
+        <text x="598" y="75" text-anchor="end" font-size="16" font-weight="500" fill="#efc07d">I decide</text>
+        <rect x="362" y="112" width="236" height="84" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="160" text-anchor="middle" font-size="19" fill="#f7f7f7">Reply to mentor</text>
+        <rect x="362" y="216" width="236" height="84" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="264" text-anchor="middle" font-size="19" fill="#f7f7f7">Pick top 3 tasks</text>
+
+        <rect x="648" y="28" width="284" height="324" rx="16" fill="#121213" stroke="#52525a" stroke-width="1.5" stroke-dasharray="6 4"/>
+        <rect x="672" y="52" width="96" height="34" rx="8" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="720" y="75" text-anchor="middle" font-size="16" font-weight="500" fill="#b8b8c0">No tag</text>
+        <text x="908" y="75" text-anchor="end" font-size="16" fill="#92929b">Private</text>
+        <rect x="760" y="176" width="60" height="48" rx="8" fill="#1c1c1f" stroke="#92929b" stroke-width="1.75"/>
+        <path d="M 774 176 V 162 A 16 16 0 0 1 806 162 V 176" stroke="#92929b" stroke-width="1.75"/>
+        <circle cx="790" cy="200" r="4" fill="#92929b"/>
+        <text x="790" y="264" text-anchor="middle" font-size="18" fill="#92929b">AI strictly ignores</text>
+        </svg></div></figure>
+                <div class="pb-tabs" data-pb-tabs style="margin-top:22px;">
+                  <div class="pb-tablist" role="tablist" aria-label="Everyday examples">
+                    <button type="button" class="pb-tab" role="tab" id="tab-wf-1" aria-controls="panel-wf-1" aria-selected="true">Save a note</button>
+                    <button type="button" class="pb-tab" role="tab" id="tab-wf-2" aria-controls="panel-wf-2" aria-selected="false" tabindex="-1">Delegate @ai</button>
+                    <button type="button" class="pb-tab" role="tab" id="tab-wf-3" aria-controls="panel-wf-3" aria-selected="false" tabindex="-1">Morning check</button>
+                    <button type="button" class="pb-tab" role="tab" id="tab-wf-4" aria-controls="panel-wf-4" aria-selected="false" tabindex="-1">Pause anything</button>
+                  </div>
+                  <div class="pb-tabpanel" role="tabpanel" id="panel-wf-1" aria-labelledby="tab-wf-1">
+                    <div class="pb-wf-cols">
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">You type</span><p>"Spoke to Maya. Send slides Friday."</p></div>
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">AI checks</span><p>Shows a quick preview and waits for "yes".</p></div>
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">Result</span><p>Logs the chat, adds Friday's task, updates Maya.</p></div>
+                    </div>
+                  </div>
+                  <div class="pb-tabpanel" role="tabpanel" id="panel-wf-2" aria-labelledby="tab-wf-2" hidden>
+                    <div class="pb-wf-cols">
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">You type</span><p>"@ai Break down my ML paper."</p></div>
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">AI works</span><p>Splits it into small steps with dates.</p></div>
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">Result</span><p>Adds 1 project, 5 tasks, and a 1-page note.</p></div>
+                    </div>
+                  </div>
+                  <div class="pb-tabpanel" role="tabpanel" id="panel-wf-3" aria-labelledby="tab-wf-3" hidden>
+                    <div class="pb-wf-cols">
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">When</span><p>At 9:00 AM, or whenever you open Antigravity.</p></div>
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">AI sorts</span><p>Picks your top 3 tasks and hides old skipped items.</p></div>
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">Result</span><p>One calm message instead of 40 pings.</p></div>
+                    </div>
+                  </div>
+                  <div class="pb-tabpanel" role="tabpanel" id="panel-wf-4" aria-labelledby="tab-wf-4" hidden>
+                    <div class="pb-wf-cols">
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">You edit</span><p>Change a row in <code>Projects</code> to <code>Paused</code>.</p></div>
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">AI checks</span><p>Reads that column before every run.</p></div>
+                      <div class="pb-wf-step"><span class="pb-wf-step-label">Result</span><p>The routine stops without editing any code.</p></div>
+                    </div>
+                  </div>
+                </div>
+
+                <h3 class="pb-h3" style="margin-top:34px;">5 rules I never skip</h3>
+                <ol class="pb-hairline-list">
+                  <li><span class="pb-hl-num">01</span><p><strong>Ask before sending.</strong> Never send a message or delete data without your "yes".</p></li>
+                  <li><span class="pb-hl-num">02</span><p><strong>Remember my "No".</strong> Save skipped items in <code>Dismissed</code> so they never return.</p></li>
+                  <li><span class="pb-hl-num">03</span><p><strong>Read before saving.</strong> Check the latest row first so AI never erases your edits.</p></li>
+                  <li><span class="pb-hl-num">04</span><p><strong>Code for dates.</strong> Let simple scripts check dates and timers. Use AI for thinking.</p></li>
+                  <li><span class="pb-hl-num">05</span><p><strong>Privacy in code.</strong> Run the repo's <code>check_privacy.py</code> check before sending text to external apps.</p></li>
+                </ol>
+                <p class="pb-note">Grow slowly: run it by hand first, turn on timers while your laptop is awake second, and use a cloud server only if you ever need 24/7 runs.</p>
+              </section>
+            </article>
+
+            <aside class="pb-rail" aria-label="Playbook navigation">
+              <div class="pb-rail-box">
+                <p class="pb-rail-title">On this page</p>
+                <ul class="pb-toc-list"><li><a href="#summary">Start here</a></li>
+<li><a href="#shift">The big shift</a></li>
+<li><a href="#how-it-works">How it works</a></li>
+<li><a href="#data-model">Streams and hub</a></li>
+<li><a href="#setup">10-minute setup</a></li>
+<li><a href="#workflows">Daily use and safety</a></li>
+<li><a href="#slides">Presentation deck</a></li></ul>
+              </div>
+              <div class="pb-rail-box">
+                <p class="pb-rail-meta"><strong>21 slides</strong> &middot; Press F for full screen.</p>
+                <button type="button" class="pb-btn pb-btn-compact" style="width:100%;" data-open-deck-fullscreen data-start-slide="0">
+                  <i class="ph ph-arrows-out-simple" aria-hidden="true"></i>
+                  <span>Present deck</span>
+                </button>
+              </div>
+            </aside>
+          </div><!-- /.pb-layout -->
+
+          <!-- =========================================================
+               EMBEDDED INTERACTIVE HTML PRESENTATION DECK (21 SLIDES)
+               ========================================================= -->
+          <section class="pb-deck-section" id="slides" aria-label="Personal AI 101 presentation deck">
+            <div class="pb-deck-intro">
+              <div>
+                <h2 class="pb-h2">Presentation deck</h2>
+                <p>21 low-text slides mapped to the 35-40 minute slot. Open <code>?view=deck&amp;fullscreen=1</code> to launch straight on a projector.</p>
+              </div>
+              <span class="pb-cell-num">21 slides &middot; Updated Dec 18, 2026</span>
+            </div>
+
+            <div class="pb-deck-shell">
+              <div class="pb-deck-topbar">
+                <div class="pb-deck-top-left">
+                  <span class="pb-deck-badge"><strong>Personal AI 101</strong></span>
+                </div>
+                <div class="pb-deck-top-right">
+                  <span class="pb-deck-badge" id="slide-counter-badge">01 / 21</span>
+                  <button type="button" class="pb-btn pb-btn-compact" id="btn-fullscreen" aria-pressed="false">
+                    <i class="ph ph-arrows-out-simple" aria-hidden="true"></i>
+                    <span id="fullscreen-label">Full screen</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="pb-deck-progress" role="group" aria-label="Slide progress">
+                <button type="button" class="pb-progress-step is-current" data-slide-dot="0" aria-label="Slide 1: Cover"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="1" aria-label="Slide 2: Same head, constant pull"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="2" aria-label="Slide 3: The 5 levels of using AI"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="3" aria-label="Slide 4: Easy personal agents exist"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="4" aria-label="Slide 5: Meet Google Antigravity"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="5" aria-label="Slide 6: 4 alternatives you can use"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="6" aria-label="Slide 7: 3 public skills I love"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="7" aria-label="Slide 8: OpenClaw vs. Antigravity"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="8" aria-label="Slide 9: Chatbot vs. Personal AI System"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="9" aria-label="Slide 10: 4 words, entire stack"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="10" aria-label="Slide 11: The whole system on one napkin"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="11" aria-label="Slide 12: Split life into 5 streams"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="12" aria-label="Slide 13: See it live: Inside Notion"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="13" aria-label="Slide 14: See it live: Command Center demo"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="14" aria-label="Slide 15: Start fast: the giveaway repo"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="15" aria-label="Slide 16: One hub, any memory tool"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="16" aria-label="Slide 17: In action: One note to done"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="17" aria-label="Slide 18: Steer without touching code"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="18" aria-label="Slide 19: 5 guardrails I never skip"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="19" aria-label="Slide 20: Start tonight in 10 minutes"></button>
+<button type="button" class="pb-progress-step" data-slide-dot="20" aria-label="Slide 21: Grab the repo and share feedback"></button>
+              </div>
+
+              <div class="pb-slide-stage" id="slide-stage">
+                <article class="pb-slide pb-slide-vis is-active is-cover" data-slide="0"><h2 class="pb-slide-title pb-slide-title-cover">Building a Personal AI Intelligence Layer with Antigravity</h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 120" role="img" aria-labelledby="s01-t s01-d" fill="none"><title id="s01-t">From messy life to quiet control</title><desc id="s01-d">Three connected nodes showing Messy life flowing into Your AI system and out to Quiet control.</desc>
+        <rect x="64" y="24" width="224" height="72" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.5"/>
+        <text x="176" y="67" text-anchor="middle" font-size="22" font-weight="500" fill="#b8b8c0">Messy life</text>
+
+        <line x1="288" y1="60" x2="360" y2="60" stroke="#767680" stroke-width="1.75" marker-end="url(#pb-arr)"/>
+
+        <rect x="368" y="20" width="224" height="80" rx="14" fill="#1c1c1f" stroke="#b8b8c0" stroke-width="1.5"/>
+        <text x="480" y="67" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Your AI system</text>
+
+        <line x1="592" y1="60" x2="664" y2="60" stroke="#7fb389" stroke-width="1.75" marker-end="url(#pb-arr-sage)"/>
+
+        <rect x="672" y="24" width="224" height="72" rx="14" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="784" y="67" text-anchor="middle" font-size="22" font-weight="500" fill="#a7d6b0">Quiet control</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="1"><h2 class="pb-slide-title">Same head. <span class="pb-slide-muted">Constant pull.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s02-t s02-d" fill="none"><title id="s02-t">Four sources pulling on one brain</title><desc id="s02-d">Students, working professionals, side projects, and daily noise all feed inward into one central node labeled You, 1 brain.</desc>
+        <!-- Orthogonal connectors into center (400..560, 128..252) -->
+        <path d="M 304 92 H 344 Q 352 92 352 100 V 156 Q 352 164 360 164 H 392" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <path d="M 656 92 H 616 Q 608 92 608 100 V 156 Q 608 164 600 164 H 568" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <path d="M 304 288 H 344 Q 352 288 352 280 V 224 Q 352 216 360 216 H 392" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <path d="M 656 288 H 616 Q 608 288 608 280 V 224 Q 608 216 600 216 H 568" stroke="#d97870" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#pb-arr)"/>
+
+        <!-- Subtle outer framing ring -->
+        <rect x="388" y="116" width="184" height="148" rx="22" fill="none" stroke="#303036" stroke-width="1.25" stroke-dasharray="6 5"/>
+
+        <!-- Top-left: Students -->
+        <rect x="48" y="36" width="256" height="112" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <text x="176" y="74" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Students</text>
+        <text x="176" y="102" text-anchor="middle" font-size="16" fill="#b8b8c0">Assignments &middot; Exams</text>
+        <text x="176" y="126" text-anchor="middle" font-size="16" fill="#b8b8c0">Research &middot; Internships</text>
+
+        <!-- Top-right: Working pros -->
+        <rect x="656" y="36" width="256" height="112" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <text x="784" y="74" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Working pros</text>
+        <text x="784" y="102" text-anchor="middle" font-size="16" fill="#b8b8c0">Emails &middot; Meetings</text>
+        <text x="784" y="126" text-anchor="middle" font-size="16" fill="#b8b8c0">Reports &middot; Deadlines</text>
+
+        <!-- Bottom-left: Side projects -->
+        <rect x="48" y="232" width="256" height="112" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <text x="176" y="270" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Side projects</text>
+        <text x="176" y="298" text-anchor="middle" font-size="16" fill="#b8b8c0">Half-built ideas</text>
+        <text x="176" y="322" text-anchor="middle" font-size="16" fill="#b8b8c0">38 open tabs</text>
+
+        <!-- Bottom-right: Daily noise -->
+        <rect x="656" y="232" width="256" height="112" rx="14" fill="#261818" stroke="#d97870" stroke-width="1.25" stroke-dasharray="6 4"/>
+        <text x="784" y="270" text-anchor="middle" font-size="22" font-weight="500" fill="#eba09a">Daily noise</text>
+        <text x="784" y="298" text-anchor="middle" font-size="16" fill="#b8b8c0">12 group chats</text>
+        <text x="784" y="322" text-anchor="middle" font-size="16" fill="#b8b8c0">Missed follow-ups</text>
+
+        <!-- Center node -->
+        <rect x="400" y="128" width="160" height="124" rx="16" fill="#1c1c1f" stroke="#f7f7f7" stroke-width="1.75"/>
+        <text x="480" y="186" text-anchor="middle" font-size="30" font-weight="500" fill="#f7f7f7">You</text>
+        <text x="480" y="216" text-anchor="middle" font-size="16" fill="#92929b">1 brain</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="2"><h2 class="pb-slide-title">The 5 levels of <span class="pb-slide-muted">using AI.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s03-t s03-d" fill="none"><title id="s03-t">Five levels of using AI</title><desc id="s03-d">Ascending five-step staircase from L1 Chatbot and L2 Copilot, through L3 Agent, up to L4 Autopilot and L5 AI System.</desc>
+        <!-- Baseline -->
+        <line x1="36" y1="316" x2="924" y2="316" stroke="#52525a" stroke-width="1.5"/>
+
+        <!-- L1 -->
+        <rect x="48" y="232" width="160" height="84" rx="10" fill="#121213" stroke="#303036" stroke-width="1.25"/>
+        <text x="128" y="264" text-anchor="middle" font-size="13" fill="#92929b" class="m">L1</text>
+        <text x="128" y="286" text-anchor="middle" font-size="19" font-weight="500" fill="#f7f7f7">Chatbot</text>
+        <text x="128" y="306" text-anchor="middle" font-size="13.5" fill="#92929b">Copy-paste</text>
+
+        <!-- L2 -->
+        <rect x="224" y="188" width="160" height="128" rx="10" fill="#121213" stroke="#303036" stroke-width="1.25"/>
+        <text x="304" y="220" text-anchor="middle" font-size="13" fill="#92929b" class="m">L2</text>
+        <text x="304" y="244" text-anchor="middle" font-size="19" font-weight="500" fill="#f7f7f7">Copilot</text>
+        <text x="304" y="266" text-anchor="middle" font-size="13.5" fill="#92929b">Inline help</text>
+
+        <!-- L3 -->
+        <rect x="400" y="140" width="160" height="176" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="172" text-anchor="middle" font-size="13" fill="#b8b8c0" class="m">L3</text>
+        <text x="480" y="196" text-anchor="middle" font-size="19" font-weight="500" fill="#f7f7f7">Agent</text>
+        <text x="480" y="218" text-anchor="middle" font-size="13.5" fill="#b8b8c0">Coding and tasks</text>
+
+        <!-- Callout above L3 -->
+        <text x="480" y="88" text-anchor="middle" font-size="15" fill="#b8b8c0">Used only for code</text>
+        <line x1="480" y1="98" x2="480" y2="132" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+
+        <!-- L4 -->
+        <rect x="576" y="92" width="160" height="224" rx="10" fill="#16241a" stroke="#7fb389" stroke-width="1.5"/>
+        <text x="656" y="124" text-anchor="middle" font-size="13" fill="#7fb389" class="m">L4</text>
+        <text x="656" y="148" text-anchor="middle" font-size="19" font-weight="500" fill="#f7f7f7">Autopilot</text>
+        <text x="656" y="170" text-anchor="middle" font-size="13.5" fill="#a7d6b0">Rules and clock</text>
+
+        <!-- L5 -->
+        <rect x="752" y="44" width="160" height="272" rx="10" fill="#16241a" stroke="#7fb389" stroke-width="2"/>
+        <text x="832" y="78" text-anchor="middle" font-size="13" fill="#7fb389" class="m">L5</text>
+        <text x="832" y="102" text-anchor="middle" font-size="19" font-weight="500" fill="#a7d6b0">AI System</text>
+        <text x="832" y="124" text-anchor="middle" font-size="13.5" fill="#b8b8c0">Life workflow</text>
+
+        <!-- Brackets -->
+        <path d="M 52 328 V 338 H 380 V 328" stroke="#52525a" stroke-width="1.5"/>
+        <text x="216" y="362" text-anchor="middle" font-size="15.5" fill="#92929b">Most people stop here</text>
+
+        <path d="M 580 328 V 338 H 908 V 328" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="744" y="362" text-anchor="middle" font-size="16" font-weight="500" fill="#a7d6b0">Today's session</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="3"><h2 class="pb-slide-title">Easy personal agents <span class="pb-slide-muted">already exist.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s04-easy-t s04-easy-d" fill="none"><title id="s04-easy-t">Ready-made personal assistants versus full control</title><desc id="s04-easy-d">Four ready-made personal assistants (Google Minis, ChatGPT Dots, Claude Duet, and Grokbot) contrasted with the tradeoff of pre-configured defaults versus full control in Antigravity.</desc>
+        <!-- Top 4 plug-and-play agents (clean hairline row) -->
+        <rect x="28" y="24" width="904" height="140" rx="16" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <line x1="254" y1="24" x2="254" y2="164" stroke="#303036" stroke-width="1.25"/>
+        <line x1="480" y1="24" x2="480" y2="164" stroke="#303036" stroke-width="1.25"/>
+        <line x1="706" y1="24" x2="706" y2="164" stroke="#303036" stroke-width="1.25"/>
+
+        <text x="141" y="72" text-anchor="middle" font-size="13.5" fill="#92929b" class="m">Google</text>
+        <text x="141" y="106" text-anchor="middle" font-size="24" font-weight="500" fill="#f7f7f7">Minis</text>
+        <text x="141" y="136" text-anchor="middle" font-size="14.5" fill="#b8b8c0">Personal agents</text>
+
+        <text x="367" y="72" text-anchor="middle" font-size="13.5" fill="#92929b" class="m">OpenAI</text>
+        <text x="367" y="106" text-anchor="middle" font-size="24" font-weight="500" fill="#f7f7f7">ChatGPT Dots</text>
+        <text x="367" y="136" text-anchor="middle" font-size="14.5" fill="#b8b8c0">Always-on agents</text>
+
+        <text x="593" y="72" text-anchor="middle" font-size="13.5" fill="#92929b" class="m">Anthropic</text>
+        <text x="593" y="106" text-anchor="middle" font-size="24" font-weight="500" fill="#f7f7f7">Claude Duet</text>
+        <text x="593" y="136" text-anchor="middle" font-size="14.5" fill="#b8b8c0">Proactive briefs</text>
+
+        <text x="819" y="72" text-anchor="middle" font-size="13.5" fill="#92929b" class="m">xAI</text>
+        <text x="819" y="106" text-anchor="middle" font-size="24" font-weight="500" fill="#f7f7f7">Grokbot</text>
+        <text x="819" y="136" text-anchor="middle" font-size="14.5" fill="#b8b8c0">Cloud coworker</text>
+
+        <!-- Orthogonal drops to tradeoff vs control -->
+        <path d="M 320 164 V 188 Q 320 196 312 196 H 256 Q 248 196 248 204 V 220" stroke="#e2a452" stroke-width="1.5" marker-end="url(#pb-arr-amber)"/>
+        <path d="M 640 164 V 188 Q 640 196 648 196 H 704 Q 712 196 712 204 V 220" stroke="#7fb389" stroke-width="1.75" marker-end="url(#pb-arr-sage)"/>
+
+        <!-- Left: Easy setup, less visibility -->
+        <rect x="40" y="228" width="416" height="128" rx="16" fill="#251e14" stroke="#e2a452" stroke-width="1.5" stroke-dasharray="6 4"/>
+        <text x="248" y="274" text-anchor="middle" font-size="23" font-weight="500" fill="#efc07d">Low setup, less control</text>
+        <text x="248" y="308" text-anchor="middle" font-size="16" fill="#b8b8c0">Heavily pre-configured &middot; Hard to see inside</text>
+
+        <!-- Right: Want full control -->
+        <rect x="504" y="228" width="416" height="128" rx="16" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="712" y="274" text-anchor="middle" font-size="23" font-weight="500" fill="#a7d6b0">Want full control?</text>
+        <text x="712" y="308" text-anchor="middle" font-size="16" fill="#f7f7f7">Build on Antigravity (transparent rules)</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="4"><h2 class="pb-slide-title">Meet Google <span class="pb-slide-muted">Antigravity.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s04-t s04-d" fill="none"><title id="s04-t">Google Antigravity four official options</title><desc id="s04-d">Google Antigravity offers four official options: Antigravity App (recommended white squircle icon) as the featured desktop pick, alongside Antigravity CLI with its pixel rainbow icon, Antigravity IDE with its black-grid icon, and Antigravity SDK for Python.</desc>
+        <!-- Left Hero: Antigravity App (Recommended) -->
+        <rect x="28" y="28" width="384" height="276" rx="18" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <rect x="242" y="13" width="150" height="28" rx="8" fill="#1c1c1f" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="317" y="32" text-anchor="middle" font-size="13" font-weight="500" fill="#a7d6b0">Recommended</text>
+
+        <image href="/assets/images/antigravity-app-icon.png" x="164" y="56" width="112" height="112" preserveAspectRatio="xMidYMid meet"/>
+        <text x="220" y="206" text-anchor="middle" font-size="25" font-weight="500" fill="#f7f7f7">Antigravity App</text>
+        <text x="220" y="236" text-anchor="middle" font-size="16" font-weight="500" fill="#a7d6b0">Best for this project</text>
+        <text x="220" y="268" text-anchor="middle" font-size="14.5" fill="#b8b8c0">White icon &middot; Desktop app &middot; Skills &amp; clocks</text>
+
+        <!-- Right Hairline Sheet: CLI, IDE, SDK -->
+        <rect x="440" y="28" width="492" height="276" rx="18" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <line x1="440" y1="120" x2="932" y2="120" stroke="#303036" stroke-width="1.25"/>
+        <line x1="440" y1="212" x2="932" y2="212" stroke="#303036" stroke-width="1.25"/>
+
+        <!-- Row 1: Antigravity CLI -->
+        <image href="/assets/images/antigravity-cli-icon.svg" x="464" y="42" width="64" height="64" preserveAspectRatio="xMidYMid meet"/>
+        <text x="550" y="68" font-size="21" font-weight="500" fill="#f7f7f7">Antigravity CLI</text>
+        <rect x="712" y="48" width="48" height="24" rx="6" fill="#1c1c1f" stroke="#52525a" stroke-width="1"/>
+        <text x="736" y="65" text-anchor="middle" font-size="13" fill="#a7d6b0" class="m">agy</text>
+        <text x="550" y="94" font-size="14.5" fill="#b8b8c0">Pixel icon &middot; Terminal &middot; Scripts &middot; SSH</text>
+
+        <!-- Row 2: Antigravity IDE -->
+        <image href="/assets/images/antigravity-ide-icon.png" x="464" y="134" width="64" height="64" preserveAspectRatio="xMidYMid meet"/>
+        <text x="550" y="160" font-size="21" font-weight="500" fill="#f7f7f7">Antigravity IDE</text>
+        <text x="550" y="186" font-size="14.5" fill="#b8b8c0">Black grid icon &middot; Daily coding &middot; Visual diffs</text>
+
+        <!-- Row 3: Antigravity SDK -->
+        <image href="/assets/images/antigravity-sdk-icon.svg" x="464" y="226" width="64" height="64" preserveAspectRatio="xMidYMid meet"/>
+        <text x="550" y="252" font-size="21" font-weight="500" fill="#f7f7f7">Antigravity SDK</text>
+        <rect x="720" y="232" width="64" height="24" rx="6" fill="#1c1c1f" stroke="#52525a" stroke-width="1"/>
+        <text x="752" y="249" text-anchor="middle" font-size="12.5" fill="#b8b8c0" class="m">Python</text>
+        <text x="550" y="278" font-size="14.5" fill="#b8b8c0">Build custom autonomous agents in code</text>
+
+        <!-- Shared engine bar -->
+        <line x1="220" y1="304" x2="220" y2="336" stroke="#7fb389" stroke-width="1.5"/>
+        <line x1="686" y1="304" x2="686" y2="336" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="172" y="328" width="616" height="36" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <a href="https://antigravity.google/download" target="_blank" rel="noopener">
+          <text x="480" y="351" text-anchor="middle" font-size="14.5" fill="#b8b8c0">Same core engine &middot; <tspan fill="#a7d6b0" class="m">antigravity.google/download</tspan></text>
+        </a>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="5"><h2 class="pb-slide-title">4 alternatives <span class="pb-slide-muted">you can use.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s06-alt-t s06-alt-d" fill="none"><title id="s06-alt-t">Four alternatives to Google Antigravity</title><desc id="s06-alt-d">Four agentic tools you can choose instead: OpenAI Codex, Claude Code, OpenCode with OpenRouter, and Cursor, all sharing the same skills and memory principles.</desc>
+        <!-- 2x2 hairline sheet -->
+        <rect x="36" y="24" width="888" height="272" rx="18" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <line x1="480" y1="24" x2="480" y2="296" stroke="#303036" stroke-width="1.25"/>
+        <line x1="36" y1="160" x2="924" y2="160" stroke="#303036" stroke-width="1.25"/>
+
+        <!-- 01 Codex -->
+        <text x="72" y="64" font-size="13.5" fill="#92929b" class="m">01 &middot; OpenAI</text>
+        <text x="72" y="102" font-size="25" font-weight="500" fill="#f7f7f7">Codex</text>
+        <text x="72" y="132" font-size="16" fill="#b8b8c0">Terminal CLI and desktop agent</text>
+
+        <!-- 02 Claude Code -->
+        <text x="516" y="64" font-size="13.5" fill="#92929b" class="m">02 &middot; Anthropic</text>
+        <text x="516" y="102" font-size="25" font-weight="500" fill="#f7f7f7">Claude Code</text>
+        <text x="516" y="132" font-size="16" fill="#b8b8c0">Terminal agent with skills and subagents</text>
+
+        <!-- 03 OpenCode + OpenRouter -->
+        <text x="72" y="200" font-size="13.5" fill="#a7d6b0" class="m">03 &middot; Open source</text>
+        <text x="72" y="238" font-size="25" font-weight="500" fill="#f7f7f7">OpenCode + OpenRouter</text>
+        <text x="72" y="268" font-size="16" fill="#b8b8c0">Bring any model through OpenRouter</text>
+
+        <!-- 04 Cursor -->
+        <text x="516" y="200" font-size="13.5" fill="#92929b" class="m">04 &middot; Multi-model</text>
+        <text x="516" y="238" font-size="25" font-weight="500" fill="#f7f7f7">Cursor</text>
+        <text x="516" y="268" font-size="16" fill="#b8b8c0">AI editor paired with CLI workflows</text>
+
+        <!-- Shared strip -->
+        <rect x="160" y="324" width="640" height="38" rx="10" fill="#1c1c1f" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="480" y="348" text-anchor="middle" font-size="15.5" fill="#a7d6b0">Same playbook works everywhere: memory, skills, and guardrails</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="6"><h2 class="pb-slide-title">3 public skills <span class="pb-slide-muted">I love.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s05-t s05-d" fill="none"><title id="s05-t">Three public skills: Ponytail, Brag, and Taste Skill</title><desc id="s05-d">Three equal hairline-separated columns listing Ponytail for minimal code, Brag for turning a repo into a launch video, and Taste Skill for removing AI-slop UI.</desc>
+        <rect x="36" y="36" width="888" height="308" rx="18" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <line x1="332" y1="36" x2="332" y2="344" stroke="#303036" stroke-width="1.25"/>
+        <line x1="628" y1="36" x2="628" y2="344" stroke="#303036" stroke-width="1.25"/>
+
+        <!-- 1. Ponytail -->
+        <text x="184" y="92" text-anchor="middle" font-size="14" fill="#92929b" class="m">01</text>
+        <rect x="152" y="116" width="64" height="64" rx="14" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <line x1="170" y1="134" x2="198" y2="162" stroke="#f7f7f7" stroke-width="2" stroke-linecap="round"/>
+        <line x1="198" y1="134" x2="170" y2="162" stroke="#f7f7f7" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="169" cy="164" r="4.5" fill="#1c1c1f" stroke="#f7f7f7" stroke-width="1.75"/>
+        <circle cx="199" cy="164" r="4.5" fill="#1c1c1f" stroke="#f7f7f7" stroke-width="1.75"/>
+        <text x="184" y="228" text-anchor="middle" font-size="26" font-weight="500" fill="#f7f7f7">Ponytail</text>
+        <text x="184" y="258" text-anchor="middle" font-size="17" fill="#b8b8c0">No bloated code</text>
+        <a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener">
+          <text x="184" y="302" text-anchor="middle" font-size="13.5" fill="#a7d6b0" class="m">DietrichGebert/ponytail</text>
+        </a>
+
+        <!-- 2. Brag -->
+        <text x="480" y="92" text-anchor="middle" font-size="14" fill="#92929b" class="m">02</text>
+        <rect x="448" y="116" width="64" height="64" rx="14" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <polygon points="471,134 471,162 496,148" fill="#f7f7f7"/>
+        <text x="480" y="228" text-anchor="middle" font-size="26" font-weight="500" fill="#f7f7f7">Brag</text>
+        <text x="480" y="258" text-anchor="middle" font-size="17" fill="#b8b8c0">Repo to launch video</text>
+        <a href="https://github.com/latent-spaces/brag" target="_blank" rel="noopener">
+          <text x="480" y="302" text-anchor="middle" font-size="13.5" fill="#a7d6b0" class="m">latent-spaces/brag</text>
+        </a>
+
+        <!-- 3. Taste Skill -->
+        <text x="776" y="92" text-anchor="middle" font-size="14" fill="#92929b" class="m">03</text>
+        <rect x="744" y="116" width="64" height="64" rx="14" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="760" y="132" width="32" height="32" rx="5" stroke="#f7f7f7" stroke-width="1.75"/>
+        <line x1="760" y1="143" x2="792" y2="143" stroke="#f7f7f7" stroke-width="1.5"/>
+        <line x1="772" y1="143" x2="772" y2="164" stroke="#f7f7f7" stroke-width="1.5"/>
+        <text x="776" y="228" text-anchor="middle" font-size="26" font-weight="500" fill="#f7f7f7">Taste Skill</text>
+        <text x="776" y="258" text-anchor="middle" font-size="17" fill="#b8b8c0">No AI-slop UI</text>
+        <a href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener">
+          <text x="776" y="302" text-anchor="middle" font-size="13.5" fill="#a7d6b0" class="m">Leonxlnx/taste-skill</text>
+        </a>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="7"><h2 class="pb-slide-title">"Like OpenClaw?" <span class="pb-slide-muted">Similar, less upkeep.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s06-t s06-d" fill="none"><title id="s06-t">OpenClaw versus Antigravity maintenance comparison</title><desc id="s06-d">Shared local-first foundation branching to OpenClaw, which is self-maintained with manual updates, and Antigravity, which is ready out of the box with direct updates.</desc>
+        <!-- Shared top bar -->
+        <rect x="144" y="24" width="672" height="52" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="56" text-anchor="middle" font-size="17" fill="#f7f7f7">Both: local-first &middot; skills &middot; tools &middot; clock (laptop awake)</text>
+
+        <!-- Orthogonal splits -->
+        <path d="M 320 76 V 100 Q 320 108 312 108 H 248 Q 240 108 240 116 V 132" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <path d="M 640 76 V 100 Q 640 108 648 108 H 712 Q 720 108 720 116 V 132" stroke="#7fb389" stroke-width="1.75" marker-end="url(#pb-arr-sage)"/>
+
+        <!-- Left: OpenClaw -->
+        <rect x="64" y="140" width="352" height="208" rx="16" fill="#121213" stroke="#52525a" stroke-width="1.5" stroke-dasharray="6 4"/>
+        <circle cx="240" cy="196" r="24" fill="#1c1c1f" stroke="#52525a" stroke-width="1.5"/>
+        <circle cx="240" cy="196" r="8" stroke="#b8b8c0" stroke-width="1.75"/>
+        <line x1="240" y1="180" x2="240" y2="185" stroke="#b8b8c0" stroke-width="2" stroke-linecap="round"/>
+        <line x1="240" y1="207" x2="240" y2="212" stroke="#b8b8c0" stroke-width="2" stroke-linecap="round"/>
+        <line x1="224" y1="196" x2="229" y2="196" stroke="#b8b8c0" stroke-width="2" stroke-linecap="round"/>
+        <line x1="251" y1="196" x2="256" y2="196" stroke="#b8b8c0" stroke-width="2" stroke-linecap="round"/>
+        <text x="240" y="260" text-anchor="middle" font-size="26" font-weight="500" fill="#f7f7f7">OpenClaw</text>
+        <text x="240" y="292" text-anchor="middle" font-size="17" fill="#b8b8c0">Self-maintained</text>
+        <text x="240" y="318" text-anchor="middle" font-size="17" fill="#92929b">Manual updates</text>
+
+        <!-- Center vs badge -->
+        <circle cx="480" cy="244" r="22" fill="#161617" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="250" text-anchor="middle" font-size="16" fill="#b8b8c0">vs</text>
+
+        <!-- Right: Antigravity -->
+        <rect x="544" y="140" width="352" height="208" rx="16" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <circle cx="720" cy="196" r="24" fill="#1c1c1f" stroke="#7fb389" stroke-width="1.5"/>
+        <polyline points="710,197 717,204 731,189" stroke="#a7d6b0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="720" y="260" text-anchor="middle" font-size="26" font-weight="500" fill="#f7f7f7">Antigravity</text>
+        <text x="720" y="292" text-anchor="middle" font-size="17" fill="#b8b8c0">Ready out of the box</text>
+        <text x="720" y="318" text-anchor="middle" font-size="17" font-weight="500" fill="#a7d6b0">Updates arrive directly</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="8"><h2 class="pb-slide-title">Chatbot vs. <span class="pb-slide-muted">Personal AI System.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s07-t s07-d" fill="none"><title id="s07-t">Chatbot versus Personal AI System</title><desc id="s07-d">A standalone chatbot that resets every tab contrasted with a Personal AI System linking AI to Memory, Hands, Handbook, and Clock.</desc>
+        <!-- Left: Chatbot -->
+        <rect x="48" y="60" width="268" height="260" rx="16" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="104" y="112" width="156" height="92" rx="12" fill="#161617" stroke="#52525a" stroke-width="1.5"/>
+        <line x1="120" y1="188" x2="148" y2="128" stroke="#303036" stroke-width="1.5"/>
+        <line x1="140" y1="188" x2="156" y2="152" stroke="#303036" stroke-width="1.25"/>
+        <text x="182" y="166" text-anchor="middle" font-size="28" fill="#92929b" class="m">? ...</text>
+        <text x="182" y="252" text-anchor="middle" font-size="24" font-weight="500" fill="#f7f7f7">Chatbot</text>
+        <text x="182" y="280" text-anchor="middle" font-size="16" fill="#92929b">Resets every tab</text>
+
+        <line x1="328" y1="190" x2="404" y2="190" stroke="#7fb389" stroke-width="1.75" marker-end="url(#pb-arr-sage)"/>
+
+        <!-- Right: Personal AI System -->
+        <rect x="416" y="32" width="496" height="316" rx="18" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="664" y="72" text-anchor="middle" font-size="22" font-weight="500" fill="#a7d6b0">Personal AI System</text>
+
+        <!-- Orthogonal spokes from center (664, 204) -->
+        <path d="M 624 188 H 560 V 156" stroke="#7fb389" stroke-width="1.5"/>
+        <path d="M 704 188 H 768 V 156" stroke="#7fb389" stroke-width="1.5"/>
+        <path d="M 624 220 H 560 V 252" stroke="#7fb389" stroke-width="1.5"/>
+        <path d="M 704 220 H 768 V 252" stroke="#7fb389" stroke-width="1.5"/>
+
+        <rect x="468" y="100" width="164" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="550" y="135" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Memory</text>
+
+        <rect x="696" y="100" width="164" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="778" y="135" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Hands</text>
+
+        <rect x="468" y="252" width="164" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="550" y="287" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Handbook</text>
+
+        <rect x="696" y="252" width="164" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="778" y="287" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Clock</text>
+
+        <rect x="624" y="172" width="80" height="64" rx="14" fill="#121213" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="664" y="211" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">AI</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="9"><h2 class="pb-slide-title">4 words. <span class="pb-slide-muted">Entire stack.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s08-t s08-d" fill="none"><title id="s08-t">Four building blocks translated to plain English</title><desc id="s08-d">Four columns mapping Memory to Notion, Google Sheets, Markdown, or Airtable; Hands to MCP or API; Handbook to SKILL.md; and Clock to /automation.</desc>
+        <rect x="28" y="32" width="904" height="316" rx="18" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <line x1="254" y1="32" x2="254" y2="348" stroke="#303036" stroke-width="1.25"/>
+        <line x1="480" y1="32" x2="480" y2="348" stroke="#303036" stroke-width="1.25"/>
+        <line x1="706" y1="32" x2="706" y2="348" stroke="#303036" stroke-width="1.25"/>
+
+        <!-- 1. Memory -->
+        <rect x="113" y="68" width="56" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <ellipse cx="141" cy="87" rx="13" ry="5" stroke="#f7f7f7" stroke-width="1.6"/>
+        <path d="M 128 87 V 105 A 13 5 0 0 0 154 105 V 87" stroke="#f7f7f7" stroke-width="1.6"/>
+        <text x="141" y="160" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Memory</text>
+        <rect x="65" y="180" width="152" height="34" rx="8" fill="#16241a" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="141" y="202" text-anchor="middle" font-size="15.5" font-weight="500" fill="#a7d6b0">Notion</text>
+        <rect x="65" y="222" width="152" height="34" rx="8" fill="#16241a" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="141" y="244" text-anchor="middle" font-size="15.5" font-weight="500" fill="#a7d6b0">Google Sheets</text>
+        <rect x="65" y="264" width="152" height="34" rx="8" fill="#16241a" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="141" y="286" text-anchor="middle" font-size="15" font-weight="500" fill="#a7d6b0">Local .md files</text>
+        <text x="141" y="324" text-anchor="middle" font-size="13.5" fill="#92929b">Airtable &middot; local folders</text>
+
+        <!-- 2. Hands -->
+        <rect x="339" y="68" width="56" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="355" y="90" width="24" height="16" rx="3" stroke="#f7f7f7" stroke-width="1.6"/>
+        <line x1="362" y1="83" x2="362" y2="90" stroke="#f7f7f7" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="372" y1="83" x2="372" y2="90" stroke="#f7f7f7" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="367" y="164" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Hands</text>
+        <text x="367" y="224" text-anchor="middle" font-size="22" font-weight="500" fill="#a7d6b0" class="m">MCP / API</text>
+        <text x="367" y="260" text-anchor="middle" font-size="16" fill="#b8b8c0">USB-C for your apps</text>
+
+        <!-- 3. Handbook -->
+        <rect x="565" y="68" width="56" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="580" y="81" width="26" height="30" rx="4" stroke="#f7f7f7" stroke-width="1.6"/>
+        <line x1="586" y1="91" x2="600" y2="91" stroke="#f7f7f7" stroke-width="1.5"/>
+        <line x1="586" y1="97" x2="600" y2="97" stroke="#f7f7f7" stroke-width="1.5"/>
+        <line x1="586" y1="103" x2="595" y2="103" stroke="#f7f7f7" stroke-width="1.5"/>
+        <text x="593" y="164" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Handbook</text>
+        <text x="593" y="224" text-anchor="middle" font-size="21" font-weight="500" fill="#a7d6b0" class="m">SKILL.md</text>
+        <text x="593" y="260" text-anchor="middle" font-size="16" fill="#b8b8c0">1-page plain rules</text>
+
+        <!-- 4. Clock -->
+        <rect x="791" y="68" width="56" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <circle cx="819" cy="96" r="14" stroke="#f7f7f7" stroke-width="1.6"/>
+        <line x1="819" y1="96" x2="819" y2="88" stroke="#f7f7f7" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="819" y1="96" x2="826" y2="100" stroke="#f7f7f7" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="819" y="164" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Clock</text>
+        <text x="819" y="224" text-anchor="middle" font-size="19" font-weight="500" fill="#a7d6b0" class="m">/automation</text>
+        <text x="819" y="260" text-anchor="middle" font-size="16" fill="#b8b8c0">Runs on schedule</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="10"><h2 class="pb-slide-title">The whole system <span class="pb-slide-muted">on one napkin.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s09-t s09-d" fill="none"><title id="s09-t">End-to-end system architecture on one napkin</title><desc id="s09-d">You talk in plain English to Antigravity, containing SKILL.md, Subagents, and /automation, which connects through an MCP or API bridge to Notion or Sheets, Files or Web, and Mail or Chat.</desc>
+        <!-- Arrows -->
+        <line x1="176" y1="190" x2="244" y2="190" stroke="#767680" stroke-width="1.75" marker-start="url(#pb-arr)" marker-end="url(#pb-arr)"/>
+        <line x1="516" y1="190" x2="576" y2="190" stroke="#767680" stroke-width="1.75" marker-start="url(#pb-arr)" marker-end="url(#pb-arr)"/>
+        <!-- Orthogonal fan out of Bridge -->
+        <path d="M 708 164 H 736 Q 744 164 744 156 V 104 Q 744 96 752 96 H 772" stroke="#7fb389" stroke-width="1.5" marker-end="url(#pb-arr-sage)"/>
+        <line x1="708" y1="190" x2="772" y2="190" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <path d="M 708 216 H 736 Q 744 216 744 224 V 276 Q 744 284 752 284 H 772" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+
+        <!-- You -->
+        <rect x="28" y="132" width="140" height="116" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.5"/>
+        <text x="98" y="186" text-anchor="middle" font-size="24" font-weight="500" fill="#f7f7f7">You</text>
+        <text x="98" y="214" text-anchor="middle" font-size="14.5" fill="#92929b">Plain English</text>
+
+        <!-- Antigravity container -->
+        <rect x="252" y="52" width="256" height="276" rx="18" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="380" y="96" text-anchor="middle" font-size="23" font-weight="500" fill="#a7d6b0">Antigravity</text>
+
+        <rect x="280" y="120" width="200" height="52" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="380" y="152" text-anchor="middle" font-size="17" fill="#f7f7f7" class="m">SKILL.md</text>
+
+        <rect x="280" y="188" width="200" height="52" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="380" y="220" text-anchor="middle" font-size="18" fill="#f7f7f7">Subagents</text>
+
+        <rect x="280" y="256" width="200" height="52" rx="10" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <text x="380" y="288" text-anchor="middle" font-size="16" fill="#b8b8c0" class="m">/automation</text>
+
+        <!-- Bridge -->
+        <rect x="584" y="132" width="124" height="116" rx="14" fill="#1c1c1f" stroke="#52525a" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <text x="646" y="186" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Bridge</text>
+        <text x="646" y="212" text-anchor="middle" font-size="13.5" fill="#b8b8c0" class="m">MCP / API</text>
+
+        <!-- Targets -->
+        <rect x="780" y="56" width="152" height="80" rx="12" fill="#16241a" stroke="#7fb389" stroke-width="1.5"/>
+        <text x="856" y="92" text-anchor="middle" font-size="18" font-weight="500" fill="#f7f7f7">Notion /</text>
+        <text x="856" y="114" text-anchor="middle" font-size="18" font-weight="500" fill="#f7f7f7">Sheets</text>
+
+        <rect x="780" y="152" width="152" height="76" rx="12" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <text x="856" y="196" text-anchor="middle" font-size="17" fill="#b8b8c0">.md files / Web</text>
+
+        <rect x="780" y="244" width="152" height="76" rx="12" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <text x="856" y="288" text-anchor="middle" font-size="18" fill="#b8b8c0">Mail / Chat</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="11"><h2 class="pb-slide-title">Split life into <span class="pb-slide-muted">5 streams.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s11-t s11-d" fill="none"><title id="s11-t">Splitting your week into five streams</title><desc id="s11-d">Your week fans orthogonally into five streams: Inbox, Projects, Growth, People, and Opportunities, with a bracket recommending picking 3 to 5.</desc>
+        <!-- Source -->
+        <rect x="36" y="128" width="160" height="124" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.5"/>
+        <text x="116" y="182" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">Your</text>
+        <text x="116" y="210" text-anchor="middle" font-size="22" font-weight="500" fill="#f7f7f7">week</text>
+
+        <!-- Orthogonal 5-way fan -->
+        <line x1="196" y1="190" x2="236" y2="190" stroke="#767680" stroke-width="1.5"/>
+        <line x1="236" y1="56" x2="236" y2="324" stroke="#767680" stroke-width="1.5"/>
+        <line x1="236" y1="56" x2="280" y2="56" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <line x1="236" y1="123" x2="280" y2="123" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <line x1="236" y1="190" x2="280" y2="190" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <line x1="236" y1="257" x2="280" y2="257" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+        <line x1="236" y1="324" x2="280" y2="324" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+
+        <!-- 5 stream rows -->
+        <rect x="288" y="30" width="468" height="52" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="316" y="62" font-size="19" font-weight="500" fill="#f7f7f7">1. Inbox</text>
+        <text x="728" y="62" text-anchor="end" font-size="15.5" fill="#92929b">Mail &middot; Chats</text>
+
+        <rect x="288" y="97" width="468" height="52" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="316" y="129" font-size="19" font-weight="500" fill="#f7f7f7">2. Projects</text>
+        <text x="728" y="129" text-anchor="end" font-size="15.5" fill="#92929b">Assignments &middot; Work</text>
+
+        <rect x="288" y="164" width="468" height="52" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="316" y="196" font-size="19" font-weight="500" fill="#f7f7f7">3. Growth</text>
+        <text x="728" y="196" text-anchor="end" font-size="15.5" fill="#92929b">Research &middot; Skills</text>
+
+        <rect x="288" y="231" width="468" height="52" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="316" y="263" font-size="19" font-weight="500" fill="#f7f7f7">4. People</text>
+        <text x="728" y="263" text-anchor="end" font-size="15.5" fill="#92929b">Mentors &middot; Team</text>
+
+        <rect x="288" y="298" width="468" height="52" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="316" y="330" font-size="19" font-weight="500" fill="#f7f7f7">5. Opportunities</text>
+        <text x="728" y="330" text-anchor="end" font-size="15.5" fill="#92929b">Events &middot; Roles</text>
+
+        <!-- Right bracket -->
+        <path d="M 780 44 H 796 V 336 H 780" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="862" y="182" text-anchor="middle" font-size="22" font-weight="500" fill="#a7d6b0">Pick</text>
+        <text x="862" y="210" text-anchor="middle" font-size="22" font-weight="500" fill="#a7d6b0">3 to 5</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="12">
+      <h2 class="pb-slide-title">Path 1: <span class="pb-slide-muted">Inside Notion.</span></h2>
+      <div class="pb-notion-preview">
+        <div class="pb-notion-mock">
+          <div class="pb-notion-cover">
+            <span>Notion &middot; Antigravity Demo</span>
+            <span>8 linked tables</span>
+          </div>
+          <div class="pb-notion-body">
+            <div class="pb-notion-title-row">
+              <i class="ph ph-heart" aria-hidden="true" style="color:var(--pb-ink-3);"></i>
+              <span>Antigravity</span>
+            </div>
+            <div class="pb-notion-callout">One task list. Everything else links to it. Tell Antigravity what happened; it files the rest.</div>
+            <div class="pb-notion-db-grid">
+              <div class="pb-notion-db-pill is-hub"><strong>Tasks</strong><span>24 rows &middot; Hub</span></div>
+              <div class="pb-notion-db-pill"><strong>Projects</strong><span>10 rows</span></div>
+              <div class="pb-notion-db-pill"><strong>People</strong><span>12 rows</span></div>
+              <div class="pb-notion-db-pill"><strong>Events</strong><span>8 rows</span></div>
+              <div class="pb-notion-db-pill"><strong>Ideas</strong><span>8 rows</span></div>
+              <div class="pb-notion-db-pill"><strong>Courses</strong><span>7 rows</span></div>
+              <div class="pb-notion-db-pill"><strong>Chats</strong><span>10 rows</span></div>
+              <div class="pb-notion-db-pill"><strong>Learnings</strong><span>6 rows</span></div>
+            </div>
+            <div class="pb-notion-mini-rows">
+              <div class="pb-notion-mini-row">
+                <span>@me Review Q1 onboarding wireframes</span>
+                <span class="pb-notion-tag is-high">High</span>
+              </div>
+              <div class="pb-notion-mini-row">
+                <span>@ai Summarize 12 customer interview transcripts</span>
+                <span class="pb-notion-tag">@ai</span>
+              </div>
+              <div class="pb-notion-mini-row">
+                <span>Book annual dental checkup</span>
+                <span class="pb-notion-tag">Private</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pb-notion-side">
+          <div>
+            <h3>Live Notion walkthrough</h3>
+            <p>If you choose Notion as your memory layer, every stream connects back into one clean Tasks table.</p>
+            <ul class="pb-notion-points">
+              <li><i class="ph ph-check-circle" aria-hidden="true"></i><span>1 Tasks hub, 0 duplicate to-do lists</span></li>
+              <li><i class="ph ph-check-circle" aria-hidden="true"></i><span>@ai, @me, and untagged private rows</span></li>
+              <li><i class="ph ph-check-circle" aria-hidden="true"></i><span>Monochrome, distraction-free layout</span></li>
+            </ul>
+          </div>
+          <a href="https://app.notion.com/p/Antigravity-43beb0e53bcf81ccb444e82a6e1372e2" target="_blank" rel="noopener" class="pb-btn pb-btn-primary" style="width:100%;justify-content:center;">
+            <i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            <span>Open live Notion page</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+<article class="pb-slide pb-slide-vis pb-slide-demo" data-slide="13">
+      <h2 class="pb-slide-title">Path 2: <span class="pb-slide-muted">Custom Command Center.</span></h2>
+      <div class="pb-cc" data-pb-cc aria-label="Interactive Personal AI Command Center demo">
+        <div class="pb-cc-nav">
+          <div class="pb-cc-brand">
+            <i class="ph ph-clover" aria-hidden="true"></i>
+            <span>ATLAS</span>
+          </div>
+          <div class="pb-cc-tabs" role="tablist" aria-label="Command Center sections">
+            <button type="button" class="pb-cc-tab is-active" role="tab" aria-selected="true" data-cc-tab="Home">Home</button>
+            <button type="button" class="pb-cc-tab" role="tab" aria-selected="false" data-cc-tab="Projects">Projects <span class="pb-cc-tab-count">4</span></button>
+            <button type="button" class="pb-cc-tab" role="tab" aria-selected="false" data-cc-tab="Hub">Hub <span class="pb-cc-tab-count" data-cc-count="Hub">6</span></button>
+            <button type="button" class="pb-cc-tab" role="tab" aria-selected="false" data-cc-tab="Board">Board <span class="pb-cc-tab-count" data-cc-count="Board">6</span></button>
+          </div>
+          <div class="pb-cc-nav-right">
+            <span class="pb-cc-live-dot" aria-hidden="true"></span>
+            <span>Synced &middot; Demo mode</span>
+          </div>
+        </div>
+
+        <div class="pb-cc-body">
+          <!-- TAB 1: HOME -->
+          <div class="pb-cc-panel" data-cc-panel="Home">
+            <div class="pb-cc-brief">
+              <div class="pb-cc-brief-left">
+                <strong>Saturday, December 19, 2026</strong>
+                <span>3 urgent items &middot; 4 automated projects running &middot; 1 morning ping sent</span>
+              </div>
+              <form class="pb-cc-cmd" data-cc-cmd-form>
+                <input type="text" data-cc-cmd-input placeholder='Try: "@ai summarize 5 links"' aria-label="Queue demo task">
+                <button type="submit" class="pb-cc-cmd-btn">Queue</button>
+              </form>
+            </div>
+            <div class="pb-cc-home-grid">
+              <div>
+                <div class="pb-cc-sec-head">
+                  <span>Action stream (click row to inspect draft)</span>
+                  <span>Today</span>
+                </div>
+                <div class="pb-cc-stream">
+                  <div class="pb-cc-row">
+                    <div class="pb-cc-row-main" data-cc-expand>
+                      <div class="pb-cc-row-text">
+                        <div class="pb-cc-row-title">Reply to Diya on Q1 onboarding screens</div>
+                        <div class="pb-cc-row-meta">Email &middot; Draft ready &middot; Waiting 18h</div>
+                      </div>
+                      <span class="pb-cc-pill is-urgent">Urgent</span>
+                    </div>
+                    <div class="pb-cc-row-detail">
+                      <span>Draft: "Reviewed the 2-step flow. Looks clean. Approved to share in Monday review."</span>
+                      <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Approve">Approve</button>
+                    </div>
+                  </div>
+                  <div class="pb-cc-row">
+                    <div class="pb-cc-row-main" data-cc-expand>
+                      <div class="pb-cc-row-text">
+                        <div class="pb-cc-row-title">AI Builders Meetup speaker order sign-off</div>
+                        <div class="pb-cc-row-meta">Chat &middot; Nandini Bose &middot; Due Dec 20</div>
+                      </div>
+                      <span class="pb-cc-pill">@me</span>
+                    </div>
+                    <div class="pb-cc-row-detail" hidden>
+                      <span>Draft: "Locked slots 1 to 6. Sending the 1-page attendee checklist tonight."</span>
+                      <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Approve">Approve</button>
+                    </div>
+                  </div>
+                  <div class="pb-cc-row">
+                    <div class="pb-cc-row-main" data-cc-expand>
+                      <div class="pb-cc-row-text">
+                        <div class="pb-cc-row-title">Open Source Hackathon shortlist (3 matches)</div>
+                        <div class="pb-cc-row-meta">Scout &middot; Filtered 28 listings in Gurugram</div>
+                      </div>
+                      <span class="pb-cc-pill is-ai">@ai</span>
+                    </div>
+                    <div class="pb-cc-row-detail" hidden>
+                      <span>Top pick: Open Source Weekend Hackathon (Jan 17, 36-hour MCP track).</span>
+                      <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Save">Save</button>
+                    </div>
+                  </div>
+                  <div class="pb-cc-row">
+                    <div class="pb-cc-row-main" data-cc-expand>
+                      <div class="pb-cc-row-text">
+                        <div class="pb-cc-row-title">Weekly funnel metrics anomaly check</div>
+                        <div class="pb-cc-row-meta">Data digest &middot; Step-2 drop-off down 4%</div>
+                      </div>
+                      <span class="pb-cc-pill is-ai">@ai</span>
+                    </div>
+                    <div class="pb-cc-row-detail" hidden>
+                      <span>Summary appended to Weekly Metrics Digest sheet with zero manual copy-paste.</span>
+                      <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Ack">Ack</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="pb-cc-rail-box">
+                  <div class="pb-cc-sec-head" style="margin-bottom:6px;">
+                    <span>Autonomous engines</span>
+                    <span>Click to inspect</span>
+                  </div>
+                  <div class="pb-cc-engine-row" data-cc-jump-proj="inbox">
+                    <span>Morning Inbox Digest</span>
+                    <span class="pb-cc-pill is-ai" data-cc-proj-pill="inbox">Active</span>
+                  </div>
+                  <div class="pb-cc-engine-row" data-cc-jump-proj="study">
+                    <span>Weekly Study Tracker</span>
+                    <span class="pb-cc-pill is-ai" data-cc-proj-pill="study">Active</span>
+                  </div>
+                  <div class="pb-cc-engine-row" data-cc-jump-proj="scout">
+                    <span>Event &amp; Hackathon Scout</span>
+                    <span class="pb-cc-pill is-ai" data-cc-proj-pill="scout">Active</span>
+                  </div>
+                  <div class="pb-cc-engine-row" data-cc-jump-proj="blog">
+                    <span>Portfolio &amp; Blog Watch</span>
+                    <span class="pb-cc-pill" data-cc-proj-pill="blog">Paused</span>
+                  </div>
+                </div>
+
+                <div class="pb-cc-rail-box" style="margin-bottom:0;">
+                  <div class="pb-cc-sec-head" style="margin-bottom:6px;">
+                    <span>Quick sweeps</span>
+                    <span>Safe to close</span>
+                  </div>
+                  <div class="pb-cc-row-meta" style="line-height:1.55;">
+                    14 newsletter threads and 9 FYI chat rooms auto-grouped so you never scroll noise first thing in the morning.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: PROJECTS (MASTER-DETAIL ENGINE ROOM) -->
+          <div class="pb-cc-panel" data-cc-panel="Projects" hidden>
+            <div class="pb-cc-proj-grid">
+              <div class="pb-cc-proj-list">
+                <button type="button" class="pb-cc-proj-item is-selected" data-cc-proj-btn="inbox">
+                  <span class="pb-cc-proj-item-top"><span>Morning Inbox Digest</span></span>
+                  <small>Daily 8:30 AM &middot; Mail &amp; Chat</small>
+                </button>
+                <button type="button" class="pb-cc-proj-item" data-cc-proj-btn="study">
+                  <span class="pb-cc-proj-item-top"><span>Weekly Study Tracker</span></span>
+                  <small>Every Sunday &middot; Courses &amp; Notes</small>
+                </button>
+                <button type="button" class="pb-cc-proj-item" data-cc-proj-btn="scout">
+                  <span class="pb-cc-proj-item-top"><span>Event &amp; Hackathon Scout</span></span>
+                  <small>Daily 9:00 AM &middot; Local &amp; Online</small>
+                </button>
+                <button type="button" class="pb-cc-proj-item" data-cc-proj-btn="blog">
+                  <span class="pb-cc-proj-item-top"><span>Portfolio &amp; Blog Watch</span></span>
+                  <small>Mondays &middot; SEO &amp; Broken Links</small>
+                </button>
+              </div>
+
+              <div class="pb-cc-proj-detail" data-cc-proj-view="inbox">
+                <div class="pb-cc-proj-head">
+                  <div>
+                    <h4>Morning Inbox Digest</h4>
+                    <p>Scans unread emails and chats from the last 48h, separates urgent replies from FYI noise, and stages 3 short reply drafts.</p>
+                  </div>
+                  <button type="button" class="pb-cc-switch is-on" data-cc-proj-toggle="inbox" aria-pressed="true"><i class="ph ph-power" aria-hidden="true"></i><span>Active</span></button>
+                </div>
+                <ul class="pb-cc-report-list">
+                  <li><strong>Last run</strong><span>Saturday, December 19, 2026 &middot; 42 threads triaged</span></li>
+                  <li><strong>Actionable replies staged</strong><span>3 drafts waiting in Hub (zero auto-sends)</span></li>
+                  <li><strong>Safe to close grouped</strong><span>23 low-priority threads muted in one click</span></li>
+                  <li><strong>Rule file</strong><span>.agents/skills/inbox-triage/SKILL.md</span></li>
+                </ul>
+              </div>
+
+              <div class="pb-cc-proj-detail" data-cc-proj-view="study" hidden>
+                <div class="pb-cc-proj-head">
+                  <div>
+                    <h4>Weekly Study Tracker</h4>
+                    <p>Reads active course deadlines, splits remaining modules into 30-minute study blocks, and summarizes saved reading links.</p>
+                  </div>
+                  <button type="button" class="pb-cc-switch is-on" data-cc-proj-toggle="study" aria-pressed="true"><i class="ph ph-power" aria-hidden="true"></i><span>Active</span></button>
+                </div>
+                <ul class="pb-cc-report-list">
+                  <li><strong>Last run</strong><span>Sunday, December 13, 2026 &middot; 3 courses synced</span></li>
+                  <li><strong>This week focus</strong><span>Building Agentic AI Systems (Module 3 due Dec 26)</span></li>
+                  <li><strong>Notes distilled</strong><span>2 new Learnings cards drafted from saved links</span></li>
+                  <li><strong>Rule file</strong><span>.agents/skills/study-planner/SKILL.md</span></li>
+                </ul>
+              </div>
+
+              <div class="pb-cc-proj-detail" data-cc-proj-view="scout" hidden>
+                <div class="pb-cc-proj-head">
+                  <div>
+                    <h4>Event &amp; Hackathon Scout</h4>
+                    <p>Scans community calendars and newsletters for tech meetups, hackathons, and workshops in Delhi NCR, skipping dismissed topics.</p>
+                  </div>
+                  <button type="button" class="pb-cc-switch is-on" data-cc-proj-toggle="scout" aria-pressed="true"><i class="ph ph-power" aria-hidden="true"></i><span>Active</span></button>
+                </div>
+                <ul class="pb-cc-report-list">
+                  <li><strong>Last run</strong><span>Saturday, December 19, 2026 &middot; 28 listings checked</span></li>
+                  <li><strong>Shortlisted</strong><span>3 relevant events pushed to Hub</span></li>
+                  <li><strong>Memory of No applied</strong><span>11 previously skipped topics filtered silently</span></li>
+                  <li><strong>Rule file</strong><span>.agents/skills/event-scout/SKILL.md</span></li>
+                </ul>
+              </div>
+
+              <div class="pb-cc-proj-detail" data-cc-proj-view="blog" hidden>
+                <div class="pb-cc-proj-head">
+                  <div>
+                    <h4>Portfolio &amp; Blog Watch</h4>
+                    <p>Checks live site links, inspects meta tags, and flags stale metrics across case studies every Monday morning.</p>
+                  </div>
+                  <button type="button" class="pb-cc-switch" data-cc-proj-toggle="blog" aria-pressed="false"><i class="ph ph-power" aria-hidden="true"></i><span>Paused</span></button>
+                </div>
+                <ul class="pb-cc-report-list">
+                  <li><strong>Last run</strong><span>Monday, December 14, 2026 &middot; 0 broken links</span></li>
+                  <li><strong>Status</strong><span>Paused while building new playbook slides</span></li>
+                  <li><strong>Toggle control</strong><span>Resume anytime with 1 click, zero code edits</span></li>
+                  <li><strong>Rule file</strong><span>.agents/skills/site-audit/SKILL.md</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: HUB (UNIFIED TRIAGE QUEUE) -->
+          <div class="pb-cc-panel" data-cc-panel="Hub" hidden>
+            <div class="pb-cc-toolbar">
+              <div class="pb-cc-chips">
+                <button type="button" class="pb-cc-chip is-active" data-cc-hub-filter="all">All</button>
+                <button type="button" class="pb-cc-chip" data-cc-hub-filter="urgent">Urgent</button>
+                <button type="button" class="pb-cc-chip" data-cc-hub-filter="safe">Safe to close</button>
+                <button type="button" class="pb-cc-chip" data-cc-hub-filter="fyi">Notices &amp; FYI</button>
+              </div>
+              <input type="search" class="pb-cc-search" data-cc-hub-search placeholder="Filter triage queue..." aria-label="Search Hub queue">
+            </div>
+            <div class="pb-cc-stream">
+              <div class="pb-cc-row" data-cc-hub-row data-cc-hub-cat="urgent">
+                <div class="pb-cc-row-main">
+                  <div class="pb-cc-row-text">
+                    <div class="pb-cc-row-title">Diya Menon &middot; Final sign-off on 2-step onboarding screens</div>
+                    <div class="pb-cc-row-meta">Email &middot; Reply draft staged &middot; Needs your yes</div>
+                  </div>
+                  <span class="pb-cc-pill is-urgent">Urgent</span>
+                  <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Approve">Approve</button>
+                </div>
+              </div>
+              <div class="pb-cc-row" data-cc-hub-row data-cc-hub-cat="urgent">
+                <div class="pb-cc-row-main">
+                  <div class="pb-cc-row-text">
+                    <div class="pb-cc-row-title">Kabir Malhotra &middot; API copy freeze before Wednesday deploy</div>
+                    <div class="pb-cc-row-meta">Chat &middot; Linked to Q1 Onboarding Revamp</div>
+                  </div>
+                  <span class="pb-cc-pill is-urgent">Urgent</span>
+                  <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Approve">Approve</button>
+                </div>
+              </div>
+              <div class="pb-cc-row" data-cc-hub-row data-cc-hub-cat="urgent">
+                <div class="pb-cc-row-main">
+                  <div class="pb-cc-row-text">
+                    <div class="pb-cc-row-title">Nandini Bose &middot; Confirm Demo Day speaker sequence</div>
+                    <div class="pb-cc-row-meta">Chat &middot; Event: Year-End Community Demo Day</div>
+                  </div>
+                  <span class="pb-cc-pill">@me</span>
+                  <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Send">Send</button>
+                </div>
+              </div>
+              <div class="pb-cc-row" data-cc-hub-row data-cc-hub-cat="safe">
+                <div class="pb-cc-row-main">
+                  <div class="pb-cc-row-text">
+                    <div class="pb-cc-row-title">Design Ops Announcements &middot; 14 unread updates</div>
+                    <div class="pb-cc-row-meta">Chat space &middot; Zero mentions of you &middot; Safe to mark read</div>
+                  </div>
+                  <span class="pb-cc-pill">Safe to close</span>
+                  <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Mark read">Mark read</button>
+                </div>
+              </div>
+              <div class="pb-cc-row" data-cc-hub-row data-cc-hub-cat="safe">
+                <div class="pb-cc-row-main">
+                  <div class="pb-cc-row-text">
+                    <div class="pb-cc-row-title">Weekend Runners Group &middot; 22 photos from Sunday run</div>
+                    <div class="pb-cc-row-meta">Chat space &middot; No action requested</div>
+                  </div>
+                  <span class="pb-cc-pill">Safe to close</span>
+                  <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Mark read">Mark read</button>
+                </div>
+              </div>
+              <div class="pb-cc-row" data-cc-hub-row data-cc-hub-cat="fyi">
+                <div class="pb-cc-row-main">
+                  <div class="pb-cc-row-text">
+                    <div class="pb-cc-row-title">DeepLearning.AI &middot; Module 3 office hours recording live</div>
+                    <div class="pb-cc-row-meta">Newsletter &middot; Logged under Courses</div>
+                  </div>
+                  <span class="pb-cc-pill">FYI</span>
+                  <button type="button" class="pb-cc-act-btn" data-cc-resolve data-cc-label="Archive">Archive</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 4: BOARD (2-COLUMN STUDIO GRID) -->
+          <div class="pb-cc-panel" data-cc-panel="Board" hidden>
+            <div class="pb-cc-toolbar">
+              <div class="pb-cc-chips">
+                <button type="button" class="pb-cc-chip is-active" data-cc-board-filter="all">All lanes</button>
+                <button type="button" class="pb-cc-chip" data-cc-board-filter="@ai">@ai runs it</button>
+                <button type="button" class="pb-cc-chip" data-cc-board-filter="@me">@me decides</button>
+              </div>
+              <span style="font-size:12px;color:var(--cc-ink-3);">Click any box to complete</span>
+            </div>
+            <div class="pb-cc-board-grid">
+              <div class="pb-cc-board-col">
+                <div class="pb-cc-sec-head">
+                  <span>To-Dos</span>
+                  <span>Active</span>
+                </div>
+                <div data-cc-todo-list>
+                  <div class="pb-cc-task-row" data-cc-task data-cc-owner="@ai">
+                    <button type="button" class="pb-cc-check" data-cc-check aria-label="Toggle task" aria-pressed="false"></button>
+                    <div class="pb-cc-row-text">
+                      <div class="pb-cc-row-title">Summarize 12 customer interview transcripts</div>
+                      <div class="pb-cc-row-meta">Customer Voice Playbook &middot; Due Dec 20</div>
+                    </div>
+                    <span class="pb-cc-pill is-ai">@ai</span>
+                  </div>
+                  <div class="pb-cc-task-row" data-cc-task data-cc-owner="@ai">
+                    <button type="button" class="pb-cc-check" data-cc-check aria-label="Toggle task" aria-pressed="false"></button>
+                    <div class="pb-cc-row-text">
+                      <div class="pb-cc-row-title">Research 3 open-source calendar MCP tools</div>
+                      <div class="pb-cc-row-meta">Pocket Brief &middot; Due Dec 21</div>
+                    </div>
+                    <span class="pb-cc-pill is-ai">@ai</span>
+                  </div>
+                  <div class="pb-cc-task-row" data-cc-task data-cc-owner="@me">
+                    <button type="button" class="pb-cc-check" data-cc-check aria-label="Toggle task" aria-pressed="false"></button>
+                    <div class="pb-cc-row-text">
+                      <div class="pb-cc-row-title">Reply to Kavya with 2027 career priorities</div>
+                      <div class="pb-cc-row-meta">Personal Portfolio &middot; Due Dec 23</div>
+                    </div>
+                    <span class="pb-cc-pill">@me</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pb-cc-board-col">
+                <div class="pb-cc-sec-head">
+                  <span>AIs from Meetings</span>
+                  <span>Auto-extracted</span>
+                </div>
+                <div>
+                  <div class="pb-cc-task-row" data-cc-task data-cc-owner="@me">
+                    <button type="button" class="pb-cc-check" data-cc-check aria-label="Toggle task" aria-pressed="false"></button>
+                    <div class="pb-cc-row-text">
+                      <div class="pb-cc-row-title">Review Q1 onboarding wireframes with Diya</div>
+                      <div class="pb-cc-row-meta">From: Onboarding sync &middot; Due Dec 19</div>
+                    </div>
+                    <span class="pb-cc-pill is-urgent">High</span>
+                  </div>
+                  <div class="pb-cc-task-row" data-cc-task data-cc-owner="@ai">
+                    <button type="button" class="pb-cc-check" data-cc-check aria-label="Toggle task" aria-pressed="false"></button>
+                    <div class="pb-cc-row-text">
+                      <div class="pb-cc-row-title">Draft 1-page Demo Day attendee checklist</div>
+                      <div class="pb-cc-row-meta">From: Nandini 1:1 &middot; Due Dec 24</div>
+                    </div>
+                    <span class="pb-cc-pill is-ai">@ai</span>
+                  </div>
+                  <div class="pb-cc-task-row" data-cc-task data-cc-owner="@me">
+                    <button type="button" class="pb-cc-check" data-cc-check aria-label="Toggle task" aria-pressed="false"></button>
+                    <div class="pb-cc-row-text">
+                      <div class="pb-cc-row-title">Approve Q1 roadmap review slides</div>
+                      <div class="pb-cc-row-meta">From: Sprint planning &middot; Due Dec 22</div>
+                    </div>
+                    <span class="pb-cc-pill">@me</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pb-cc-toast" data-cc-toast role="status" aria-live="polite"></div>
+      </div>
+    </article>
+
+<article class="pb-slide pb-slide-vis" data-slide="14"><h2 class="pb-slide-title">Start fast: <span class="pb-slide-muted">the giveaway repo.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s12-t s12-d" fill="none"><title id="s12-t">The personal-ai-starter giveaway repository</title><desc id="s12-d">GitHub repository card for kapildoesmarketing/personal-ai-starter feeding into three steps: Open in Antigravity, AI asks your projects, and Builds your task board.</desc>
+        <!-- Left: Repo card -->
+        <rect x="36" y="40" width="408" height="300" rx="16" fill="#0d0d0f" stroke="#52525a" stroke-width="1.5"/>
+        <text x="68" y="88" font-size="14" fill="#92929b" class="m">github.com/kapildoesmarketing</text>
+        <a href="https://github.com/kapildoesmarketing/personal-ai-starter" target="_blank" rel="noopener">
+          <text x="68" y="124" font-size="24" font-weight="500" fill="#a7d6b0" class="m">personal-ai-starter</text>
+        </a>
+        <line x1="68" y1="148" x2="412" y2="148" stroke="#303036" stroke-width="1"/>
+        <text x="68" y="190" font-size="15.5" fill="#f7f7f7" class="m">.agents/skills/personal-ai/</text>
+        <text x="86" y="220" font-size="15" fill="#b8b8c0" class="m">SKILL.md &middot; onboard.md</text>
+        <text x="68" y="254" font-size="15.5" fill="#f7f7f7" class="m">templates/  (notion, sheets, md)</text>
+        <text x="68" y="288" font-size="15.5" fill="#f7f7f7" class="m">scripts/check_privacy.py</text>
+
+        <!-- Connector -->
+        <line x1="444" y1="190" x2="500" y2="190" stroke="#7fb389" stroke-width="1.75" marker-end="url(#pb-arr-sage)"/>
+
+        <!-- Right: 3 onboarding steps -->
+        <rect x="508" y="40" width="416" height="76" rx="14" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="540" y="85" font-size="21" font-weight="500" fill="#f7f7f7">1. Open in Antigravity</text>
+
+        <line x1="716" y1="116" x2="716" y2="144" stroke="#767680" stroke-width="1.5" marker-end="url(#pb-arr)"/>
+
+        <rect x="508" y="152" width="416" height="76" rx="14" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="540" y="197" font-size="21" font-weight="500" fill="#f7f7f7">2. AI asks your projects</text>
+
+        <line x1="716" y1="228" x2="716" y2="256" stroke="#7fb389" stroke-width="1.75" marker-end="url(#pb-arr-sage)"/>
+
+        <rect x="508" y="264" width="416" height="76" rx="14" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <text x="540" y="298" font-size="21" font-weight="500" fill="#a7d6b0">3. Builds your task board</text>
+        <text x="540" y="324" font-size="14.5" fill="#b8b8c0">Imports Notion or creates Sheets / Markdown</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="15"><h2 class="pb-slide-title">One hub. <span class="pb-slide-muted">Any memory tool.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s13-t s13-d" fill="none"><title id="s13-t">Single Tasks hub connected to six tables</title><desc id="s13-d">Central Tasks hub connected orthogonally to three core tables (Projects, People, Events) and three optional tables (Chats, Ideas, Learnings), supporting Notion, Google Sheets, and Markdown.</desc>
+        <!-- Orthogonal top rails -->
+        <path d="M 192 88 V 108 Q 192 116 200 116 H 440 V 132" stroke="#767680" stroke-width="1.5"/>
+        <line x1="480" y1="88" x2="480" y2="132" stroke="#767680" stroke-width="1.5"/>
+        <path d="M 768 88 V 108 Q 768 116 760 116 H 520 V 132" stroke="#767680" stroke-width="1.5"/>
+
+        <!-- Orthogonal bottom rails (optional dashed) -->
+        <path d="M 192 260 V 240 Q 192 232 200 232 H 440 V 216" stroke="#52525a" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <line x1="480" y1="260" x2="480" y2="216" stroke="#52525a" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <path d="M 768 260 V 240 Q 768 232 760 232 H 520 V 216" stroke="#52525a" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+        <!-- Top 3 core -->
+        <rect x="88" y="32" width="208" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.5"/>
+        <text x="192" y="67" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Projects</text>
+
+        <rect x="376" y="32" width="208" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.5"/>
+        <text x="480" y="67" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">People</text>
+
+        <rect x="664" y="32" width="208" height="56" rx="12" fill="#1c1c1f" stroke="#52525a" stroke-width="1.5"/>
+        <text x="768" y="67" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Events</text>
+
+        <!-- Center hub -->
+        <rect x="360" y="132" width="240" height="84" rx="16" fill="#16241a" stroke="#7fb389" stroke-width="2"/>
+        <text x="480" y="174" text-anchor="middle" font-size="28" font-weight="500" fill="#a7d6b0">Tasks</text>
+        <text x="480" y="198" text-anchor="middle" font-size="14.5" fill="#b8b8c0">Single hub</text>
+
+        <!-- Bottom 3 optional -->
+        <rect x="88" y="260" width="208" height="56" rx="12" fill="#121213" stroke="#303036" stroke-width="1.25" stroke-dasharray="5 4"/>
+        <text x="192" y="295" text-anchor="middle" font-size="19" fill="#b8b8c0">Chats</text>
+
+        <rect x="376" y="260" width="208" height="56" rx="12" fill="#121213" stroke="#303036" stroke-width="1.25" stroke-dasharray="5 4"/>
+        <text x="480" y="295" text-anchor="middle" font-size="19" fill="#b8b8c0">Ideas</text>
+
+        <rect x="664" y="260" width="208" height="56" rx="12" fill="#121213" stroke="#303036" stroke-width="1.25" stroke-dasharray="5 4"/>
+        <text x="768" y="295" text-anchor="middle" font-size="19" fill="#b8b8c0">Learnings</text>
+
+        <!-- Tool switcher strip -->
+        <rect x="240" y="336" width="480" height="36" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="359" text-anchor="middle" font-size="15.5" font-weight="500" fill="#f7f7f7">Notion &middot; Google Sheets &middot; Local .md files</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="16"><h2 class="pb-slide-title">In action: <span class="pb-slide-muted">One note to done.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s15-t s15-d" fill="none"><title id="s15-t">Two live delegation workflows</title><desc id="s15-d">Top row converts a quick sentence about speaking to Maya through a preview gate into a chat log, task, and contact update. Bottom row delegates breaking down an ML paper through a subagent into a project, five subtasks, and a one-page note.</desc>
+        <!-- Row 1 connector & fan -->
+        <line x1="348" y1="92" x2="576" y2="92" stroke="#e2a452" stroke-width="1.5"/>
+        <line x1="576" y1="40" x2="576" y2="144" stroke="#e2a452" stroke-width="1.5"/>
+        <line x1="576" y1="40" x2="608" y2="40" stroke="#e2a452" stroke-width="1.5" marker-end="url(#pb-arr-amber)"/>
+        <line x1="576" y1="92" x2="608" y2="92" stroke="#e2a452" stroke-width="1.5" marker-end="url(#pb-arr-amber)"/>
+        <line x1="576" y1="144" x2="608" y2="144" stroke="#e2a452" stroke-width="1.5" marker-end="url(#pb-arr-amber)"/>
+        <rect x="388" y="72" width="152" height="40" rx="10" fill="#251e14" stroke="#e2a452" stroke-width="1.25"/>
+        <text x="464" y="97" text-anchor="middle" font-size="15" font-weight="500" fill="#efc07d">Preview first</text>
+
+        <!-- Row 1 input -->
+        <rect x="28" y="36" width="320" height="112" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <text x="188" y="84" text-anchor="middle" font-size="19" fill="#f7f7f7">"Spoke to Maya.</text>
+        <text x="188" y="112" text-anchor="middle" font-size="19" fill="#f7f7f7">Send slides Friday."</text>
+
+        <!-- Row 1 outputs -->
+        <rect x="616" y="20" width="316" height="40" rx="8" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="640" y="45" font-size="16" fill="#f7f7f7">+ Chat log row</text>
+        <rect x="616" y="72" width="316" height="40" rx="8" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="640" y="97" font-size="16" fill="#f7f7f7">+ Task (due Friday)</text>
+        <rect x="616" y="124" width="316" height="40" rx="8" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="640" y="149" font-size="16" fill="#f7f7f7">~ Update Maya</text>
+
+        <!-- Divider -->
+        <line x1="28" y1="190" x2="932" y2="190" stroke="#303036" stroke-width="1.25" stroke-dasharray="6 5"/>
+
+        <!-- Row 2 connector & fan -->
+        <line x1="348" y1="288" x2="576" y2="288" stroke="#7fb389" stroke-width="1.5"/>
+        <line x1="576" y1="236" x2="576" y2="340" stroke="#7fb389" stroke-width="1.5"/>
+        <line x1="576" y1="236" x2="608" y2="236" stroke="#7fb389" stroke-width="1.5" marker-end="url(#pb-arr-sage)"/>
+        <line x1="576" y1="288" x2="608" y2="288" stroke="#7fb389" stroke-width="1.5" marker-end="url(#pb-arr-sage)"/>
+        <line x1="576" y1="340" x2="608" y2="340" stroke="#7fb389" stroke-width="1.5" marker-end="url(#pb-arr-sage)"/>
+        <rect x="388" y="268" width="152" height="40" rx="10" fill="#16241a" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="464" y="293" text-anchor="middle" font-size="15" font-weight="500" fill="#a7d6b0">Subagent</text>
+
+        <!-- Row 2 input -->
+        <rect x="28" y="232" width="320" height="112" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <text x="188" y="276" text-anchor="middle" font-size="17" font-weight="500" fill="#a7d6b0" class="m">@ai</text>
+        <text x="188" y="308" text-anchor="middle" font-size="19" fill="#f7f7f7">"Break down ML paper"</text>
+
+        <!-- Row 2 outputs -->
+        <rect x="616" y="216" width="316" height="40" rx="8" fill="#16241a" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="640" y="241" font-size="16" fill="#a7d6b0">+ Project row</text>
+        <rect x="616" y="268" width="316" height="40" rx="8" fill="#16241a" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="640" y="293" font-size="16" fill="#a7d6b0">+ 5 dated subtasks</text>
+        <rect x="616" y="320" width="316" height="40" rx="8" fill="#16241a" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="640" y="345" font-size="16" fill="#a7d6b0">+ 1-page note</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="17"><h2 class="pb-slide-title">Steer without <span class="pb-slide-muted">touching code.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s16-t s16-d" fill="none"><title id="s16-t">Control plane toggle table and one daily ping</title><desc id="s16-d">A Projects table showing Active and Paused toggles beside a transition from 40 daily alerts down to one 9:00 AM briefing ping.</desc>
+        <!-- Left: Control table -->
+        <rect x="32" y="44" width="520" height="292" rx="16" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <path d="M 32.75 60 Q 32.75 44.75 48 44.75 H 536 Q 551.25 44.75 551.25 60 V 100 H 32.75 Z" fill="#1c1c1f"/>
+        <line x1="32" y1="100" x2="552" y2="100" stroke="#52525a" stroke-width="1.25"/>
+        <text x="64" y="79" font-size="18" font-weight="500" fill="#f7f7f7">Projects table (Control plane)</text>
+
+        <!-- Row 1 -->
+        <text x="64" y="148" font-size="20" font-weight="500" fill="#f7f7f7">Morning brief</text>
+        <text x="348" y="148" font-size="16" fill="#92929b" class="m">9:00 AM</text>
+        <rect x="448" y="124" width="72" height="36" rx="18" fill="#16241a" stroke="#7fb389" stroke-width="1.5"/>
+        <circle cx="502" cy="142" r="12" fill="#7fb389"/>
+        <line x1="56" y1="180" x2="528" y2="180" stroke="#303036" stroke-width="1"/>
+
+        <!-- Row 2 -->
+        <text x="64" y="226" font-size="20" font-weight="500" fill="#f7f7f7">Event scout</text>
+        <text x="348" y="226" font-size="16" fill="#92929b" class="m">Daily</text>
+        <rect x="448" y="202" width="72" height="36" rx="18" fill="#16241a" stroke="#7fb389" stroke-width="1.5"/>
+        <circle cx="502" cy="220" r="12" fill="#7fb389"/>
+        <line x1="56" y1="258" x2="528" y2="258" stroke="#303036" stroke-width="1"/>
+
+        <!-- Row 3 -->
+        <text x="64" y="302" font-size="20" fill="#92929b">Exam prep</text>
+        <text x="348" y="302" font-size="16" fill="#92929b" class="m">May</text>
+        <rect x="448" y="278" width="72" height="36" rx="18" fill="#1c1c1f" stroke="#52525a" stroke-width="1.5"/>
+        <circle cx="466" cy="296" r="12" fill="#92929b"/>
+
+        <!-- Right: 40 alerts -> 1 ping -->
+        <rect x="616" y="52" width="312" height="92" rx="14" fill="#261818" stroke="#d97870" stroke-width="1.25" stroke-dasharray="6 4"/>
+        <text x="772" y="106" text-anchor="middle" font-size="24" fill="#eba09a" text-decoration="line-through">40 daily alerts</text>
+
+        <line x1="772" y1="144" x2="772" y2="196" stroke="#7fb389" stroke-width="1.75" marker-end="url(#pb-arr-sage)"/>
+
+        <rect x="616" y="204" width="312" height="124" rx="16" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <circle cx="676" cy="266" r="24" fill="#7fb389"/>
+        <text x="676" y="274" text-anchor="middle" font-size="24" font-weight="600" fill="#090909">1</text>
+        <text x="720" y="260" font-size="24" font-weight="500" fill="#f7f7f7">9:00 AM ping</text>
+        <text x="720" y="288" font-size="16.5" fill="#a7d6b0">Top 3 and drafts</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="18"><h2 class="pb-slide-title">5 guardrails <span class="pb-slide-muted">I never skip.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s17-t s17-d" fill="none"><title id="s17-t">Five guardrails for a Personal AI System</title><desc id="s17-d">Five numbered guardrails: Ask before sending, Remember my No, Merge before write, Code for clocks, and Privacy in code.</desc>
+        <!-- Top row (3) -->
+        <rect x="44" y="44" width="272" height="128" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="160" y="68" width="40" height="40" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="180" y="94" text-anchor="middle" font-size="17" font-weight="500" fill="#a7d6b0" class="m">01</text>
+        <text x="180" y="142" text-anchor="middle" font-size="21" font-weight="500" fill="#f7f7f7">Ask before sending</text>
+
+        <rect x="344" y="44" width="272" height="128" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="460" y="68" width="40" height="40" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="94" text-anchor="middle" font-size="17" font-weight="500" fill="#a7d6b0" class="m">02</text>
+        <text x="480" y="142" text-anchor="middle" font-size="21" font-weight="500" fill="#f7f7f7">Remember my "No"</text>
+
+        <rect x="644" y="44" width="272" height="128" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="760" y="68" width="40" height="40" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="780" y="94" text-anchor="middle" font-size="17" font-weight="500" fill="#a7d6b0" class="m">03</text>
+        <text x="780" y="142" text-anchor="middle" font-size="21" font-weight="500" fill="#f7f7f7">Merge before write</text>
+
+        <!-- Bottom row (2) -->
+        <rect x="192" y="204" width="272" height="128" rx="14" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <rect x="308" y="228" width="40" height="40" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="328" y="254" text-anchor="middle" font-size="17" font-weight="500" fill="#a7d6b0" class="m">04</text>
+        <text x="328" y="302" text-anchor="middle" font-size="21" font-weight="500" fill="#f7f7f7">Code for clocks</text>
+
+        <rect x="496" y="204" width="272" height="128" rx="14" fill="#16241a" stroke="#7fb389" stroke-width="1.5"/>
+        <rect x="612" y="228" width="40" height="40" rx="10" fill="#1c1c1f" stroke="#7fb389" stroke-width="1.25"/>
+        <text x="632" y="254" text-anchor="middle" font-size="17" font-weight="500" fill="#a7d6b0" class="m">05</text>
+        <text x="632" y="302" text-anchor="middle" font-size="21" font-weight="500" fill="#f7f7f7">Privacy in code</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="19"><h2 class="pb-slide-title">Start tonight <span class="pb-slide-muted">in 10 minutes.</span></h2><div class="pb-diag-wrap"><svg class="pb-diag" viewBox="0 0 960 380" role="img" aria-labelledby="s18-t s18-d" fill="none"><title id="s18-t">Three steps to start tonight in ten minutes</title><desc id="s18-d">Three connected steps: Clone the repo, Answer 3 questions, and Tag 1 task @ai, with a progression pill below: On-demand, Open lid, Cloud.</desc>
+        <line x1="292" y1="156" x2="364" y2="156" stroke="#767680" stroke-width="1.75" marker-end="url(#pb-arr)"/>
+        <line x1="588" y1="156" x2="660" y2="156" stroke="#7fb389" stroke-width="1.75" marker-end="url(#pb-arr-sage)"/>
+
+        <!-- Step 1 -->
+        <rect x="52" y="68" width="240" height="176" rx="16" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <circle cx="172" cy="128" r="28" fill="#1c1c1f" stroke="#52525a" stroke-width="1.5"/>
+        <text x="172" y="137" text-anchor="middle" font-size="24" font-weight="500" fill="#f7f7f7">1</text>
+        <text x="172" y="200" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Clone the repo</text>
+
+        <!-- Step 2 -->
+        <rect x="372" y="68" width="216" height="176" rx="16" fill="#121213" stroke="#52525a" stroke-width="1.25"/>
+        <circle cx="480" cy="128" r="28" fill="#1c1c1f" stroke="#52525a" stroke-width="1.5"/>
+        <text x="480" y="137" text-anchor="middle" font-size="24" font-weight="500" fill="#f7f7f7">2</text>
+        <text x="480" y="200" text-anchor="middle" font-size="20" font-weight="500" fill="#f7f7f7">Answer 4 questions</text>
+
+        <!-- Step 3 -->
+        <rect x="668" y="68" width="240" height="176" rx="16" fill="#16241a" stroke="#7fb389" stroke-width="1.75"/>
+        <circle cx="788" cy="128" r="28" fill="#1c1c1f" stroke="#7fb389" stroke-width="1.5"/>
+        <text x="788" y="137" text-anchor="middle" font-size="24" font-weight="500" fill="#a7d6b0">3</text>
+        <text x="788" y="200" text-anchor="middle" font-size="20" font-weight="500" fill="#a7d6b0">Tag 1 task @ai</text>
+
+        <!-- Progression strip -->
+        <rect x="272" y="292" width="416" height="40" rx="10" fill="#1c1c1f" stroke="#52525a" stroke-width="1.25"/>
+        <text x="480" y="317" text-anchor="middle" font-size="14.5" fill="#b8b8c0" class="m">On-demand -&gt; Open lid -&gt; Cloud</text>
+        </svg></div></article>
+
+<article class="pb-slide pb-slide-vis" data-slide="20">
+      <div class="pb-qr-slide">
+        <div class="pb-slide-head">
+          <h2 class="pb-slide-title pb-slide-title-cover">Grab the repo.<br><span style="color:var(--pb-sage);">Ask anything.</span></h2>
+          <p class="pb-slide-sub" style="margin-top:8px;">Starter repo &middot; Playbook &middot; Slides &middot; Share your feedback</p>
+          <div class="pb-hero-actions" style="margin-top:16px;">
+            <a href="https://github.com/kapildoesmarketing/personal-ai-starter" target="_blank" rel="noopener" class="pb-btn pb-btn-primary">
+              <i class="ph ph-git-branch" aria-hidden="true"></i>
+              <span>Open personal-ai-starter</span>
+            </a>
+            <a href="https://www.linkedin.com/in/kapilpidhwani/" target="_blank" rel="noopener" class="pb-btn">
+              <i class="ph ph-linkedin-logo" aria-hidden="true"></i>
+              <span>Connect on LinkedIn</span>
+            </a>
+          </div>
+        </div>
+        <div class="pb-qr-pair">
+          <div class="pb-qr-card">
+            <div class="pb-qr-frame">
+              <svg viewBox="-2 -2 45 45" shape-rendering="crispEdges" role="img" aria-label="QR code pointing to https://kapilpidhwani.in/playbooks/personal-ai-101/"><path fill="currentColor" d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM8,0h1v1h-1zM10,0h1v1h-1zM11,0h1v1h-1zM12,0h1v1h-1zM14,0h1v1h-1zM15,0h1v1h-1zM17,0h1v1h-1zM19,0h1v1h-1zM20,0h1v1h-1zM26,0h1v1h-1zM28,0h1v1h-1zM29,0h1v1h-1zM34,0h1v1h-1zM35,0h1v1h-1zM36,0h1v1h-1zM37,0h1v1h-1zM38,0h1v1h-1zM39,0h1v1h-1zM40,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM10,1h1v1h-1zM14,1h1v1h-1zM15,1h1v1h-1zM16,1h1v1h-1zM17,1h1v1h-1zM18,1h1v1h-1zM21,1h1v1h-1zM22,1h1v1h-1zM23,1h1v1h-1zM25,1h1v1h-1zM26,1h1v1h-1zM30,1h1v1h-1zM34,1h1v1h-1zM40,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM8,2h1v1h-1zM9,2h1v1h-1zM11,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM19,2h1v1h-1zM20,2h1v1h-1zM21,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM31,2h1v1h-1zM34,2h1v1h-1zM36,2h1v1h-1zM37,2h1v1h-1zM38,2h1v1h-1zM40,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM10,3h1v1h-1zM14,3h1v1h-1zM15,3h1v1h-1zM16,3h1v1h-1zM18,3h1v1h-1zM19,3h1v1h-1zM20,3h1v1h-1zM21,3h1v1h-1zM23,3h1v1h-1zM27,3h1v1h-1zM30,3h1v1h-1zM32,3h1v1h-1zM34,3h1v1h-1zM36,3h1v1h-1zM37,3h1v1h-1zM38,3h1v1h-1zM40,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h1v1h-1zM14,4h1v1h-1zM16,4h1v1h-1zM19,4h1v1h-1zM21,4h1v1h-1zM24,4h1v1h-1zM28,4h1v1h-1zM29,4h1v1h-1zM31,4h1v1h-1zM32,4h1v1h-1zM34,4h1v1h-1zM36,4h1v1h-1zM37,4h1v1h-1zM38,4h1v1h-1zM40,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM10,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM17,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM22,5h1v1h-1zM24,5h1v1h-1zM28,5h1v1h-1zM29,5h1v1h-1zM30,5h1v1h-1zM32,5h1v1h-1zM34,5h1v1h-1zM40,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM32,6h1v1h-1zM34,6h1v1h-1zM35,6h1v1h-1zM36,6h1v1h-1zM37,6h1v1h-1zM38,6h1v1h-1zM39,6h1v1h-1zM40,6h1v1h-1zM8,7h1v1h-1zM9,7h1v1h-1zM10,7h1v1h-1zM11,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM21,7h1v1h-1zM24,7h1v1h-1zM25,7h1v1h-1zM26,7h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM9,8h1v1h-1zM12,8h1v1h-1zM13,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM19,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM31,8h1v1h-1zM34,8h1v1h-1zM36,8h1v1h-1zM38,8h1v1h-1zM40,8h1v1h-1zM1,9h1v1h-1zM2,9h1v1h-1zM3,9h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM18,9h1v1h-1zM20,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM25,9h1v1h-1zM27,9h1v1h-1zM29,9h1v1h-1zM30,9h1v1h-1zM31,9h1v1h-1zM36,9h1v1h-1zM0,10h1v1h-1zM1,10h1v1h-1zM3,10h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM13,10h1v1h-1zM15,10h1v1h-1zM16,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM27,10h1v1h-1zM29,10h1v1h-1zM32,10h1v1h-1zM33,10h1v1h-1zM35,10h1v1h-1zM1,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM5,11h1v1h-1zM7,11h1v1h-1zM8,11h1v1h-1zM10,11h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM17,11h1v1h-1zM19,11h1v1h-1zM22,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM28,11h1v1h-1zM30,11h1v1h-1zM31,11h1v1h-1zM32,11h1v1h-1zM36,11h1v1h-1zM37,11h1v1h-1zM39,11h1v1h-1zM1,12h1v1h-1zM2,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM10,12h1v1h-1zM14,12h1v1h-1zM15,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM19,12h1v1h-1zM20,12h1v1h-1zM26,12h1v1h-1zM30,12h1v1h-1zM32,12h1v1h-1zM33,12h1v1h-1zM34,12h1v1h-1zM35,12h1v1h-1zM39,12h1v1h-1zM40,12h1v1h-1zM0,13h1v1h-1zM1,13h1v1h-1zM3,13h1v1h-1zM5,13h1v1h-1zM7,13h1v1h-1zM10,13h1v1h-1zM11,13h1v1h-1zM15,13h1v1h-1zM21,13h1v1h-1zM22,13h1v1h-1zM24,13h1v1h-1zM26,13h1v1h-1zM30,13h1v1h-1zM32,13h1v1h-1zM33,13h1v1h-1zM34,13h1v1h-1zM35,13h1v1h-1zM36,13h1v1h-1zM37,13h1v1h-1zM40,13h1v1h-1zM0,14h1v1h-1zM2,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM11,14h1v1h-1zM13,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM21,14h1v1h-1zM22,14h1v1h-1zM23,14h1v1h-1zM25,14h1v1h-1zM26,14h1v1h-1zM27,14h1v1h-1zM28,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM31,14h1v1h-1zM33,14h1v1h-1zM35,14h1v1h-1zM36,14h1v1h-1zM0,15h1v1h-1zM1,15h1v1h-1zM3,15h1v1h-1zM8,15h1v1h-1zM10,15h1v1h-1zM13,15h1v1h-1zM16,15h1v1h-1zM17,15h1v1h-1zM22,15h1v1h-1zM25,15h1v1h-1zM28,15h1v1h-1zM31,15h1v1h-1zM33,15h1v1h-1zM36,15h1v1h-1zM37,15h1v1h-1zM38,15h1v1h-1zM0,16h1v1h-1zM2,16h1v1h-1zM3,16h1v1h-1zM4,16h1v1h-1zM6,16h1v1h-1zM7,16h1v1h-1zM10,16h1v1h-1zM11,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM29,16h1v1h-1zM31,16h1v1h-1zM32,16h1v1h-1zM33,16h1v1h-1zM35,16h1v1h-1zM38,16h1v1h-1zM39,16h1v1h-1zM0,17h1v1h-1zM1,17h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM5,17h1v1h-1zM7,17h1v1h-1zM10,17h1v1h-1zM25,17h1v1h-1zM26,17h1v1h-1zM27,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM30,17h1v1h-1zM31,17h1v1h-1zM32,17h1v1h-1zM33,17h1v1h-1zM34,17h1v1h-1zM35,17h1v1h-1zM36,17h1v1h-1zM37,17h1v1h-1zM38,17h1v1h-1zM40,17h1v1h-1zM1,18h1v1h-1zM3,18h1v1h-1zM6,18h1v1h-1zM8,18h1v1h-1zM13,18h1v1h-1zM15,18h1v1h-1zM25,18h1v1h-1zM27,18h1v1h-1zM31,18h1v1h-1zM35,18h1v1h-1zM36,18h1v1h-1zM40,18h1v1h-1zM0,19h1v1h-1zM1,19h1v1h-1zM2,19h1v1h-1zM3,19h1v1h-1zM11,19h1v1h-1zM13,19h1v1h-1zM29,19h1v1h-1zM30,19h1v1h-1zM32,19h1v1h-1zM34,19h1v1h-1zM36,19h1v1h-1zM37,19h1v1h-1zM39,19h1v1h-1zM1,20h1v1h-1zM3,20h1v1h-1zM4,20h1v1h-1zM6,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM11,20h1v1h-1zM12,20h1v1h-1zM15,20h1v1h-1zM25,20h1v1h-1zM26,20h1v1h-1zM27,20h1v1h-1zM35,20h1v1h-1zM38,20h1v1h-1zM39,20h1v1h-1zM40,20h1v1h-1zM0,21h1v1h-1zM1,21h1v1h-1zM3,21h1v1h-1zM7,21h1v1h-1zM14,21h1v1h-1zM25,21h1v1h-1zM26,21h1v1h-1zM27,21h1v1h-1zM30,21h1v1h-1zM31,21h1v1h-1zM36,21h1v1h-1zM1,22h1v1h-1zM2,22h1v1h-1zM5,22h1v1h-1zM6,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM9,22h1v1h-1zM10,22h1v1h-1zM12,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM15,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM27,22h1v1h-1zM30,22h1v1h-1zM34,22h1v1h-1zM35,22h1v1h-1zM36,22h1v1h-1zM37,22h1v1h-1zM2,23h1v1h-1zM3,23h1v1h-1zM4,23h1v1h-1zM5,23h1v1h-1zM9,23h1v1h-1zM12,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM25,23h1v1h-1zM26,23h1v1h-1zM28,23h1v1h-1zM31,23h1v1h-1zM32,23h1v1h-1zM33,23h1v1h-1zM34,23h1v1h-1zM36,23h1v1h-1zM39,23h1v1h-1zM40,23h1v1h-1zM1,24h1v1h-1zM2,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM11,24h1v1h-1zM13,24h1v1h-1zM14,24h1v1h-1zM15,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM28,24h1v1h-1zM32,24h1v1h-1zM34,24h1v1h-1zM37,24h1v1h-1zM39,24h1v1h-1zM40,24h1v1h-1zM2,25h1v1h-1zM3,25h1v1h-1zM4,25h1v1h-1zM5,25h1v1h-1zM7,25h1v1h-1zM8,25h1v1h-1zM12,25h1v1h-1zM13,25h1v1h-1zM15,25h1v1h-1zM17,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM21,25h1v1h-1zM22,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM28,25h1v1h-1zM29,25h1v1h-1zM31,25h1v1h-1zM33,25h1v1h-1zM34,25h1v1h-1zM35,25h1v1h-1zM36,25h1v1h-1zM37,25h1v1h-1zM40,25h1v1h-1zM2,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM10,26h1v1h-1zM12,26h1v1h-1zM13,26h1v1h-1zM15,26h1v1h-1zM17,26h1v1h-1zM19,26h1v1h-1zM21,26h1v1h-1zM22,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM27,26h1v1h-1zM28,26h1v1h-1zM29,26h1v1h-1zM32,26h1v1h-1zM33,26h1v1h-1zM35,26h1v1h-1zM1,27h1v1h-1zM3,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM10,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM13,27h1v1h-1zM14,27h1v1h-1zM16,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM23,27h1v1h-1zM26,27h1v1h-1zM28,27h1v1h-1zM31,27h1v1h-1zM33,27h1v1h-1zM34,27h1v1h-1zM37,27h1v1h-1zM38,27h1v1h-1zM39,27h1v1h-1zM40,27h1v1h-1zM1,28h1v1h-1zM2,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM7,28h1v1h-1zM8,28h1v1h-1zM14,28h1v1h-1zM15,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM20,28h1v1h-1zM21,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM25,28h1v1h-1zM29,28h1v1h-1zM31,28h1v1h-1zM33,28h1v1h-1zM37,28h1v1h-1zM38,28h1v1h-1zM40,28h1v1h-1zM0,29h1v1h-1zM1,29h1v1h-1zM2,29h1v1h-1zM3,29h1v1h-1zM4,29h1v1h-1zM5,29h1v1h-1zM9,29h1v1h-1zM11,29h1v1h-1zM13,29h1v1h-1zM19,29h1v1h-1zM20,29h1v1h-1zM21,29h1v1h-1zM23,29h1v1h-1zM25,29h1v1h-1zM28,29h1v1h-1zM29,29h1v1h-1zM34,29h1v1h-1zM35,29h1v1h-1zM36,29h1v1h-1zM38,29h1v1h-1zM40,29h1v1h-1zM0,30h1v1h-1zM1,30h1v1h-1zM3,30h1v1h-1zM6,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM12,30h1v1h-1zM14,30h1v1h-1zM16,30h1v1h-1zM17,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM20,30h1v1h-1zM21,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1zM31,30h1v1h-1zM33,30h1v1h-1zM37,30h1v1h-1zM38,30h1v1h-1zM40,30h1v1h-1zM0,31h1v1h-1zM2,31h1v1h-1zM3,31h1v1h-1zM5,31h1v1h-1zM7,31h1v1h-1zM9,31h1v1h-1zM12,31h1v1h-1zM18,31h1v1h-1zM19,31h1v1h-1zM21,31h1v1h-1zM23,31h1v1h-1zM27,31h1v1h-1zM28,31h1v1h-1zM31,31h1v1h-1zM32,31h1v1h-1zM34,31h1v1h-1zM35,31h1v1h-1zM36,31h1v1h-1zM37,31h1v1h-1zM39,31h1v1h-1zM0,32h1v1h-1zM6,32h1v1h-1zM7,32h1v1h-1zM10,32h1v1h-1zM11,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM14,32h1v1h-1zM17,32h1v1h-1zM19,32h1v1h-1zM22,32h1v1h-1zM23,32h1v1h-1zM24,32h1v1h-1zM29,32h1v1h-1zM31,32h1v1h-1zM32,32h1v1h-1zM33,32h1v1h-1zM34,32h1v1h-1zM35,32h1v1h-1zM36,32h1v1h-1zM37,32h1v1h-1zM38,32h1v1h-1zM39,32h1v1h-1zM40,32h1v1h-1zM8,33h1v1h-1zM11,33h1v1h-1zM12,33h1v1h-1zM15,33h1v1h-1zM17,33h1v1h-1zM20,33h1v1h-1zM21,33h1v1h-1zM22,33h1v1h-1zM23,33h1v1h-1zM24,33h1v1h-1zM25,33h1v1h-1zM26,33h1v1h-1zM27,33h1v1h-1zM30,33h1v1h-1zM32,33h1v1h-1zM36,33h1v1h-1zM37,33h1v1h-1zM0,34h1v1h-1zM1,34h1v1h-1zM2,34h1v1h-1zM3,34h1v1h-1zM4,34h1v1h-1zM5,34h1v1h-1zM6,34h1v1h-1zM10,34h1v1h-1zM11,34h1v1h-1zM14,34h1v1h-1zM15,34h1v1h-1zM16,34h1v1h-1zM22,34h1v1h-1zM23,34h1v1h-1zM27,34h1v1h-1zM30,34h1v1h-1zM31,34h1v1h-1zM32,34h1v1h-1zM34,34h1v1h-1zM36,34h1v1h-1zM37,34h1v1h-1zM38,34h1v1h-1zM0,35h1v1h-1zM6,35h1v1h-1zM8,35h1v1h-1zM11,35h1v1h-1zM13,35h1v1h-1zM15,35h1v1h-1zM16,35h1v1h-1zM17,35h1v1h-1zM18,35h1v1h-1zM19,35h1v1h-1zM20,35h1v1h-1zM21,35h1v1h-1zM22,35h1v1h-1zM24,35h1v1h-1zM26,35h1v1h-1zM27,35h1v1h-1zM28,35h1v1h-1zM31,35h1v1h-1zM32,35h1v1h-1zM36,35h1v1h-1zM37,35h1v1h-1zM0,36h1v1h-1zM2,36h1v1h-1zM3,36h1v1h-1zM4,36h1v1h-1zM6,36h1v1h-1zM9,36h1v1h-1zM11,36h1v1h-1zM12,36h1v1h-1zM13,36h1v1h-1zM14,36h1v1h-1zM17,36h1v1h-1zM18,36h1v1h-1zM21,36h1v1h-1zM22,36h1v1h-1zM23,36h1v1h-1zM24,36h1v1h-1zM25,36h1v1h-1zM28,36h1v1h-1zM29,36h1v1h-1zM30,36h1v1h-1zM31,36h1v1h-1zM32,36h1v1h-1zM33,36h1v1h-1zM34,36h1v1h-1zM35,36h1v1h-1zM36,36h1v1h-1zM37,36h1v1h-1zM39,36h1v1h-1zM40,36h1v1h-1zM0,37h1v1h-1zM2,37h1v1h-1zM3,37h1v1h-1zM4,37h1v1h-1zM6,37h1v1h-1zM9,37h1v1h-1zM13,37h1v1h-1zM15,37h1v1h-1zM16,37h1v1h-1zM23,37h1v1h-1zM25,37h1v1h-1zM26,37h1v1h-1zM27,37h1v1h-1zM28,37h1v1h-1zM35,37h1v1h-1zM37,37h1v1h-1zM38,37h1v1h-1zM39,37h1v1h-1zM40,37h1v1h-1zM0,38h1v1h-1zM2,38h1v1h-1zM3,38h1v1h-1zM4,38h1v1h-1zM6,38h1v1h-1zM9,38h1v1h-1zM10,38h1v1h-1zM11,38h1v1h-1zM12,38h1v1h-1zM13,38h1v1h-1zM15,38h1v1h-1zM16,38h1v1h-1zM17,38h1v1h-1zM18,38h1v1h-1zM20,38h1v1h-1zM23,38h1v1h-1zM24,38h1v1h-1zM26,38h1v1h-1zM27,38h1v1h-1zM30,38h1v1h-1zM33,38h1v1h-1zM34,38h1v1h-1zM35,38h1v1h-1zM36,38h1v1h-1zM37,38h1v1h-1zM39,38h1v1h-1zM0,39h1v1h-1zM6,39h1v1h-1zM9,39h1v1h-1zM10,39h1v1h-1zM12,39h1v1h-1zM14,39h1v1h-1zM15,39h1v1h-1zM18,39h1v1h-1zM20,39h1v1h-1zM21,39h1v1h-1zM22,39h1v1h-1zM24,39h1v1h-1zM28,39h1v1h-1zM30,39h1v1h-1zM36,39h1v1h-1zM38,39h1v1h-1zM40,39h1v1h-1zM0,40h1v1h-1zM1,40h1v1h-1zM2,40h1v1h-1zM3,40h1v1h-1zM4,40h1v1h-1zM5,40h1v1h-1zM6,40h1v1h-1zM10,40h1v1h-1zM11,40h1v1h-1zM13,40h1v1h-1zM15,40h1v1h-1zM16,40h1v1h-1zM22,40h1v1h-1zM26,40h1v1h-1zM27,40h1v1h-1zM29,40h1v1h-1zM35,40h1v1h-1zM36,40h1v1h-1zM37,40h1v1h-1zM38,40h1v1h-1z"/></svg>
+              <div class="pb-qr-center-img" aria-hidden="true">
+                <img src="/assets/images/kapil-pidhwani.jpg" alt="" width="42" height="42" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="pb-qr-card-title">Playbook &amp; Repo</div>
+            <p class="pb-qr-url">kapilpidhwani.in/playbooks/personal-ai-101</p>
+          </div>
+          <div class="pb-qr-card">
+            <div class="pb-qr-frame">
+              <svg viewBox="-2 -2 41 41" shape-rendering="crispEdges" role="img" aria-label="QR code pointing to https://www.linkedin.com/in/kapilpidhwani/"><path fill="currentColor" d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM8,0h1v1h-1zM10,0h1v1h-1zM12,0h1v1h-1zM15,0h1v1h-1zM16,0h1v1h-1zM19,0h1v1h-1zM21,0h1v1h-1zM23,0h1v1h-1zM25,0h1v1h-1zM28,0h1v1h-1zM30,0h1v1h-1zM31,0h1v1h-1zM32,0h1v1h-1zM33,0h1v1h-1zM34,0h1v1h-1zM35,0h1v1h-1zM36,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h1v1h-1zM9,1h1v1h-1zM10,1h1v1h-1zM12,1h1v1h-1zM13,1h1v1h-1zM14,1h1v1h-1zM15,1h1v1h-1zM16,1h1v1h-1zM17,1h1v1h-1zM20,1h1v1h-1zM21,1h1v1h-1zM25,1h1v1h-1zM27,1h1v1h-1zM30,1h1v1h-1zM36,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM8,2h1v1h-1zM9,2h1v1h-1zM10,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM17,2h1v1h-1zM20,2h1v1h-1zM23,2h1v1h-1zM26,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM30,2h1v1h-1zM32,2h1v1h-1zM33,2h1v1h-1zM34,2h1v1h-1zM36,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM9,3h1v1h-1zM10,3h1v1h-1zM11,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM14,3h1v1h-1zM18,3h1v1h-1zM19,3h1v1h-1zM20,3h1v1h-1zM23,3h1v1h-1zM24,3h1v1h-1zM25,3h1v1h-1zM26,3h1v1h-1zM27,3h1v1h-1zM30,3h1v1h-1zM32,3h1v1h-1zM33,3h1v1h-1zM34,3h1v1h-1zM36,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM9,4h1v1h-1zM10,4h1v1h-1zM11,4h1v1h-1zM15,4h1v1h-1zM16,4h1v1h-1zM17,4h1v1h-1zM18,4h1v1h-1zM20,4h1v1h-1zM21,4h1v1h-1zM25,4h1v1h-1zM30,4h1v1h-1zM32,4h1v1h-1zM33,4h1v1h-1zM34,4h1v1h-1zM36,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM10,5h1v1h-1zM11,5h1v1h-1zM15,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM22,5h1v1h-1zM27,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM36,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM31,6h1v1h-1zM32,6h1v1h-1zM33,6h1v1h-1zM34,6h1v1h-1zM35,6h1v1h-1zM36,6h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM11,7h1v1h-1zM12,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM19,7h1v1h-1zM21,7h1v1h-1zM23,7h1v1h-1zM26,7h1v1h-1zM28,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM6,8h1v1h-1zM8,8h1v1h-1zM9,8h1v1h-1zM10,8h1v1h-1zM11,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM31,8h1v1h-1zM34,8h1v1h-1zM35,8h1v1h-1zM36,8h1v1h-1zM0,9h1v1h-1zM1,9h1v1h-1zM2,9h1v1h-1zM3,9h1v1h-1zM5,9h1v1h-1zM8,9h1v1h-1zM11,9h1v1h-1zM13,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM21,9h1v1h-1zM25,9h1v1h-1zM28,9h1v1h-1zM29,9h1v1h-1zM31,9h1v1h-1zM33,9h1v1h-1zM0,10h1v1h-1zM1,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM12,10h1v1h-1zM14,10h1v1h-1zM15,10h1v1h-1zM17,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM24,10h1v1h-1zM25,10h1v1h-1zM26,10h1v1h-1zM27,10h1v1h-1zM30,10h1v1h-1zM33,10h1v1h-1zM35,10h1v1h-1zM36,10h1v1h-1zM2,11h1v1h-1zM5,11h1v1h-1zM15,11h1v1h-1zM18,11h1v1h-1zM21,11h1v1h-1zM26,11h1v1h-1zM28,11h1v1h-1zM30,11h1v1h-1zM32,11h1v1h-1zM35,11h1v1h-1zM0,12h1v1h-1zM1,12h1v1h-1zM3,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM8,12h1v1h-1zM11,12h1v1h-1zM14,12h1v1h-1zM15,12h1v1h-1zM17,12h1v1h-1zM19,12h1v1h-1zM20,12h1v1h-1zM22,12h1v1h-1zM23,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM29,12h1v1h-1zM30,12h1v1h-1zM32,12h1v1h-1zM33,12h1v1h-1zM34,12h1v1h-1zM36,12h1v1h-1zM0,13h1v1h-1zM1,13h1v1h-1zM2,13h1v1h-1zM3,13h1v1h-1zM4,13h1v1h-1zM5,13h1v1h-1zM9,13h1v1h-1zM11,13h1v1h-1zM12,13h1v1h-1zM16,13h1v1h-1zM18,13h1v1h-1zM19,13h1v1h-1zM21,13h1v1h-1zM22,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM28,13h1v1h-1zM29,13h1v1h-1zM31,13h1v1h-1zM33,13h1v1h-1zM34,13h1v1h-1zM0,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM11,14h1v1h-1zM13,14h1v1h-1zM24,14h1v1h-1zM27,14h1v1h-1zM28,14h1v1h-1zM29,14h1v1h-1zM31,14h1v1h-1zM32,14h1v1h-1zM33,14h1v1h-1zM36,14h1v1h-1zM1,15h1v1h-1zM3,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM7,15h1v1h-1zM10,15h1v1h-1zM13,15h1v1h-1zM24,15h1v1h-1zM26,15h1v1h-1zM28,15h1v1h-1zM31,15h1v1h-1zM32,15h1v1h-1zM35,15h1v1h-1zM1,16h1v1h-1zM2,16h1v1h-1zM4,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM8,16h1v1h-1zM9,16h1v1h-1zM10,16h1v1h-1zM11,16h1v1h-1zM12,16h1v1h-1zM13,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM29,16h1v1h-1zM30,16h1v1h-1zM32,16h1v1h-1zM34,16h1v1h-1zM35,16h1v1h-1zM36,16h1v1h-1zM1,17h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM8,17h1v1h-1zM10,17h1v1h-1zM11,17h1v1h-1zM12,17h1v1h-1zM28,17h1v1h-1zM31,17h1v1h-1zM34,17h1v1h-1zM0,18h1v1h-1zM2,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM10,18h1v1h-1zM23,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM31,18h1v1h-1zM33,18h1v1h-1zM34,18h1v1h-1zM35,18h1v1h-1zM36,18h1v1h-1zM0,19h1v1h-1zM2,19h1v1h-1zM3,19h1v1h-1zM4,19h1v1h-1zM7,19h1v1h-1zM8,19h1v1h-1zM9,19h1v1h-1zM13,19h1v1h-1zM26,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM29,19h1v1h-1zM30,19h1v1h-1zM32,19h1v1h-1zM1,20h1v1h-1zM2,20h1v1h-1zM3,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM10,20h1v1h-1zM13,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM25,20h1v1h-1zM26,20h1v1h-1zM27,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM31,20h1v1h-1zM32,20h1v1h-1zM33,20h1v1h-1zM34,20h1v1h-1zM5,21h1v1h-1zM9,21h1v1h-1zM11,21h1v1h-1zM23,21h1v1h-1zM25,21h1v1h-1zM26,21h1v1h-1zM31,21h1v1h-1zM34,21h1v1h-1zM35,21h1v1h-1zM1,22h1v1h-1zM3,22h1v1h-1zM6,22h1v1h-1zM7,22h1v1h-1zM9,22h1v1h-1zM11,22h1v1h-1zM13,22h1v1h-1zM23,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM27,22h1v1h-1zM29,22h1v1h-1zM30,22h1v1h-1zM34,22h1v1h-1zM35,22h1v1h-1zM36,22h1v1h-1zM0,23h1v1h-1zM1,23h1v1h-1zM2,23h1v1h-1zM4,23h1v1h-1zM5,23h1v1h-1zM7,23h1v1h-1zM8,23h1v1h-1zM9,23h1v1h-1zM13,23h1v1h-1zM14,23h1v1h-1zM16,23h1v1h-1zM21,23h1v1h-1zM23,23h1v1h-1zM26,23h1v1h-1zM29,23h1v1h-1zM31,23h1v1h-1zM36,23h1v1h-1zM0,24h1v1h-1zM1,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM10,24h1v1h-1zM11,24h1v1h-1zM13,24h1v1h-1zM16,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM29,24h1v1h-1zM30,24h1v1h-1zM32,24h1v1h-1zM33,24h1v1h-1zM34,24h1v1h-1zM35,24h1v1h-1zM0,25h1v1h-1zM4,25h1v1h-1zM5,25h1v1h-1zM7,25h1v1h-1zM9,25h1v1h-1zM10,25h1v1h-1zM11,25h1v1h-1zM12,25h1v1h-1zM13,25h1v1h-1zM15,25h1v1h-1zM20,25h1v1h-1zM21,25h1v1h-1zM22,25h1v1h-1zM24,25h1v1h-1zM28,25h1v1h-1zM31,25h1v1h-1zM33,25h1v1h-1zM34,25h1v1h-1zM0,26h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM9,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM13,26h1v1h-1zM16,26h1v1h-1zM17,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM21,26h1v1h-1zM22,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM27,26h1v1h-1zM28,26h1v1h-1zM30,26h1v1h-1zM35,26h1v1h-1zM36,26h1v1h-1zM0,27h1v1h-1zM3,27h1v1h-1zM4,27h1v1h-1zM7,27h1v1h-1zM8,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM14,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM20,27h1v1h-1zM22,27h1v1h-1zM24,27h1v1h-1zM26,27h1v1h-1zM27,27h1v1h-1zM29,27h1v1h-1zM31,27h1v1h-1zM0,28h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM11,28h1v1h-1zM12,28h1v1h-1zM15,28h1v1h-1zM17,28h1v1h-1zM20,28h1v1h-1zM22,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM30,28h1v1h-1zM31,28h1v1h-1zM32,28h1v1h-1zM33,28h1v1h-1zM34,28h1v1h-1zM35,28h1v1h-1zM8,29h1v1h-1zM10,29h1v1h-1zM11,29h1v1h-1zM14,29h1v1h-1zM15,29h1v1h-1zM21,29h1v1h-1zM23,29h1v1h-1zM25,29h1v1h-1zM26,29h1v1h-1zM27,29h1v1h-1zM28,29h1v1h-1zM32,29h1v1h-1zM35,29h1v1h-1zM0,30h1v1h-1zM1,30h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM9,30h1v1h-1zM12,30h1v1h-1zM14,30h1v1h-1zM15,30h1v1h-1zM17,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1zM30,30h1v1h-1zM32,30h1v1h-1zM33,30h1v1h-1zM35,30h1v1h-1zM36,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM13,31h1v1h-1zM15,31h1v1h-1zM16,31h1v1h-1zM21,31h1v1h-1zM22,31h1v1h-1zM24,31h1v1h-1zM27,31h1v1h-1zM28,31h1v1h-1zM32,31h1v1h-1zM35,31h1v1h-1zM0,32h1v1h-1zM2,32h1v1h-1zM3,32h1v1h-1zM4,32h1v1h-1zM6,32h1v1h-1zM8,32h1v1h-1zM9,32h1v1h-1zM11,32h1v1h-1zM12,32h1v1h-1zM14,32h1v1h-1zM15,32h1v1h-1zM16,32h1v1h-1zM17,32h1v1h-1zM20,32h1v1h-1zM21,32h1v1h-1zM23,32h1v1h-1zM24,32h1v1h-1zM25,32h1v1h-1zM27,32h1v1h-1zM28,32h1v1h-1zM29,32h1v1h-1zM30,32h1v1h-1zM31,32h1v1h-1zM32,32h1v1h-1zM34,32h1v1h-1zM35,32h1v1h-1zM36,32h1v1h-1zM0,33h1v1h-1zM2,33h1v1h-1zM3,33h1v1h-1zM4,33h1v1h-1zM6,33h1v1h-1zM8,33h1v1h-1zM10,33h1v1h-1zM12,33h1v1h-1zM13,33h1v1h-1zM15,33h1v1h-1zM18,33h1v1h-1zM20,33h1v1h-1zM21,33h1v1h-1zM27,33h1v1h-1zM28,33h1v1h-1zM30,33h1v1h-1zM32,33h1v1h-1zM34,33h1v1h-1zM0,34h1v1h-1zM2,34h1v1h-1zM3,34h1v1h-1zM4,34h1v1h-1zM6,34h1v1h-1zM8,34h1v1h-1zM11,34h1v1h-1zM12,34h1v1h-1zM15,34h1v1h-1zM16,34h1v1h-1zM18,34h1v1h-1zM20,34h1v1h-1zM22,34h1v1h-1zM23,34h1v1h-1zM24,34h1v1h-1zM28,34h1v1h-1zM29,34h1v1h-1zM33,34h1v1h-1zM36,34h1v1h-1zM0,35h1v1h-1zM6,35h1v1h-1zM12,35h1v1h-1zM13,35h1v1h-1zM14,35h1v1h-1zM15,35h1v1h-1zM16,35h1v1h-1zM19,35h1v1h-1zM20,35h1v1h-1zM21,35h1v1h-1zM23,35h1v1h-1zM27,35h1v1h-1zM28,35h1v1h-1zM31,35h1v1h-1zM36,35h1v1h-1zM0,36h1v1h-1zM1,36h1v1h-1zM2,36h1v1h-1zM3,36h1v1h-1zM4,36h1v1h-1zM5,36h1v1h-1zM6,36h1v1h-1zM10,36h1v1h-1zM11,36h1v1h-1zM16,36h1v1h-1zM17,36h1v1h-1zM18,36h1v1h-1zM21,36h1v1h-1zM23,36h1v1h-1zM24,36h1v1h-1zM25,36h1v1h-1zM26,36h1v1h-1zM29,36h1v1h-1zM31,36h1v1h-1zM32,36h1v1h-1zM33,36h1v1h-1zM34,36h1v1h-1zM35,36h1v1h-1zM36,36h1v1h-1z"/></svg>
+              <div class="pb-qr-center-img pb-qr-center-badge" aria-hidden="true">
+                <i class="ph ph-linkedin-logo"></i>
+              </div>
+            </div>
+            <div class="pb-qr-card-title">Share Feedback</div>
+            <p class="pb-qr-url">linkedin.com/in/kapilpidhwani</p>
+          </div>
+        </div>
+      </div>
+    </article>
+              </div>
+
+              <div class="pb-deck-bottombar">
+                <button type="button" class="pb-btn pb-btn-compact" id="btn-prev-slide" disabled>
+                  <i class="ph ph-arrow-left" aria-hidden="true"></i>
+                  <span>Previous</span>
+                </button>
+                <p class="pb-deck-hint pb-kbd-only">
+                  <span class="pb-kbd">&larr;</span>
+                  <span class="pb-kbd">&rarr;</span>
+                  <span>Navigate</span>
+                  <span>&middot;</span>
+                  <span class="pb-kbd">F</span>
+                  <span>Full screen</span>
+                </p>
+                <button type="button" class="pb-btn pb-btn-primary pb-btn-compact" id="btn-next-slide">
+                  <span id="next-btn-label">Next</span>
+                  <i class="ph ph-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </section>
+        </div><!-- /#view-subpage -->
+
+        <!-- =========================================================
+             GLOBAL SIDEFOLIO FOOTER (Present on Every Page)
+             ========================================================= -->
+        <footer class="sf-footer" id="site-footer" data-framer-name="Footer">
+          <div class="sf-footer-grid">
+            <!-- Left 2/3 Card: Let's connect -->
+            <div class="sf-tray" data-framer-name="CTA Card">
+              <div class="sf-panel sf-footer-cta-panel">
+                <div class="sf-hero-lead">
+                  <h2 class="sf-footer-cta-title">
+                    <span class="sf-hero-title-primary">Let’s start a </span>
+                    <span class="sf-hero-title-muted">conversation</span>
+                  </h2>
+                  <p class="sf-footer-cta-desc">
+                    Reach out regarding leadership opportunities, keynote speaking, AI workflow exchange or strategic collaborations. I reply within one business day.
+                  </p>
+                </div>
+
+                <div class="sf-hero-actions">
+                  <a href="/contact/" class="sf-btn-primary" data-nav-trigger="contact">
+                    <span class="sf-btn-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M 11 0 L 0 11" transform="translate(11 2)"/>
+                        <path d="M 20 0 L 13 20 L 9 11 L 0 7 Z" transform="translate(2 2)"/>
+                      </svg>
+                    </span>
+                    <span class="sf-text-15">Let’s connect</span>
+                  </a>
+
+                  <button type="button" class="sf-btn-secondary" data-copy-email="kapildoesmarketing@gmail.com">
+                    <span class="sf-btn-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                      </svg>
+                    </span>
+                    <span class="sf-text-15" data-copy-email-label>Copy email</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="sf-strip">
+                <div class="sf-status-badge">
+                  <span class="sf-status-dot">
+                    <span class="sf-status-pulse"></span>
+                  </span>
+                  <p class="sf-text-12 sf-color-primary">Open to speaking &amp; collaborations</p>
+                </div>
+                <p class="sf-text-12 sf-color-tertiary">Replies within one business day</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Legal, Socials & Back to Top Bar -->
+          <div class="sf-footer-bottom">
+            <div class="sf-footer-legal sf-text-12 sf-color-secondary">
+              <span>&copy; <span class="sf-current-year">2026</span> Kapil Pidhwani</span>
+              <a href="/privacy-policy/">Privacy Policy</a>
+              <a href="/terms-of-service/">Terms of Service</a>
+              <a href="/cookie-policy/">Cookie Policy</a>
+            </div>
+
+            <div class="sf-footer-socials">
+              <a href="https://www.linkedin.com/in/kapilpidhwani/" target="_blank" rel="noopener noreferrer" class="sf-footer-icon-btn" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </a>
+              <a href="https://github.com/kapildoesmarketing" target="_blank" rel="noopener noreferrer" class="sf-footer-icon-btn" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </footer>
+
+      </main>
+    </div>
+
+  </div>
+
+  <!-- Floating Back to Top Button (Appears on Scroll in Bottom-Right Corner) -->
+  <button type="button" class="sf-floating-top-btn" data-back-to-top aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"/>
+      <path d="m5 12 7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- QR Code Modal for In-Person Networking -->
+  <div class="sf-search-modal" id="qr-modal" hidden>
+    <div class="sf-search-backdrop" data-close-qr></div>
+    <div class="sf-search-dialog sf-qr-dialog" role="dialog" aria-modal="true" aria-label="Scan QR Code to connect with Kapil Pidhwani">
+      <div class="sf-panel sf-qr-panel">
+        <div class="sf-qr-header">
+          <div>
+            <p class="sf-text-15 sf-color-primary">Scan to connect</p>
+            <p class="sf-text-12 sf-color-secondary">kapilpidhwani.in/links</p>
+          </div>
+          <button type="button" class="sf-search-esc" data-close-qr>ESC</button>
+        </div>
+        <div class="sf-qr-box" aria-label="QR Code for kapilpidhwani.in/links">
+          <svg viewBox="-2 -2 37 37" shape-rendering="crispEdges" class="sf-qr-svg" role="img" aria-label="QR code pointing to https://kapilpidhwani.in/links/">
+            <path fill="currentColor" d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM9,0h1v1h-1zM11,0h1v1h-1zM14,0h1v1h-1zM15,0h1v1h-1zM16,0h1v1h-1zM18,0h1v1h-1zM19,0h1v1h-1zM22,0h1v1h-1zM24,0h1v1h-1zM26,0h1v1h-1zM27,0h1v1h-1zM28,0h1v1h-1zM29,0h1v1h-1zM30,0h1v1h-1zM31,0h1v1h-1zM32,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM10,1h1v1h-1zM11,1h1v1h-1zM12,1h1v1h-1zM14,1h1v1h-1zM15,1h1v1h-1zM18,1h1v1h-1zM19,1h1v1h-1zM20,1h1v1h-1zM24,1h1v1h-1zM26,1h1v1h-1zM32,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM8,2h1v1h-1zM9,2h1v1h-1zM10,2h1v1h-1zM13,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM18,2h1v1h-1zM19,2h1v1h-1zM21,2h1v1h-1zM23,2h1v1h-1zM24,2h1v1h-1zM26,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM32,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM15,3h1v1h-1zM16,3h1v1h-1zM20,3h1v1h-1zM21,3h1v1h-1zM23,3h1v1h-1zM24,3h1v1h-1zM26,3h1v1h-1zM28,3h1v1h-1zM29,3h1v1h-1zM30,3h1v1h-1zM32,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM9,4h1v1h-1zM12,4h1v1h-1zM14,4h1v1h-1zM15,4h1v1h-1zM17,4h1v1h-1zM18,4h1v1h-1zM20,4h1v1h-1zM23,4h1v1h-1zM26,4h1v1h-1zM28,4h1v1h-1zM29,4h1v1h-1zM30,4h1v1h-1zM32,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM9,5h1v1h-1zM13,5h1v1h-1zM15,5h1v1h-1zM20,5h1v1h-1zM21,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM32,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM29,6h1v1h-1zM30,6h1v1h-1zM31,6h1v1h-1zM32,6h1v1h-1zM11,7h1v1h-1zM12,7h1v1h-1zM14,7h1v1h-1zM20,7h1v1h-1zM23,7h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM9,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM22,8h1v1h-1zM23,8h1v1h-1zM24,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM2,9h1v1h-1zM3,9h1v1h-1zM5,9h1v1h-1zM8,9h1v1h-1zM9,9h1v1h-1zM10,9h1v1h-1zM15,9h1v1h-1zM16,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM25,9h1v1h-1zM27,9h1v1h-1zM28,9h1v1h-1zM29,9h1v1h-1zM30,9h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM10,10h1v1h-1zM11,10h1v1h-1zM13,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM21,10h1v1h-1zM23,10h1v1h-1zM27,10h1v1h-1zM31,10h1v1h-1zM32,10h1v1h-1zM1,11h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM5,11h1v1h-1zM7,11h1v1h-1zM8,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM17,11h1v1h-1zM19,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM25,11h1v1h-1zM27,11h1v1h-1zM28,11h1v1h-1zM30,11h1v1h-1zM31,11h1v1h-1zM32,11h1v1h-1zM2,12h1v1h-1zM3,12h1v1h-1zM4,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM10,12h1v1h-1zM13,12h1v1h-1zM19,12h1v1h-1zM20,12h1v1h-1zM21,12h1v1h-1zM22,12h1v1h-1zM24,12h1v1h-1zM26,12h1v1h-1zM29,12h1v1h-1zM31,12h1v1h-1zM2,13h1v1h-1zM4,13h1v1h-1zM5,13h1v1h-1zM7,13h1v1h-1zM12,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM22,13h1v1h-1zM23,13h1v1h-1zM25,13h1v1h-1zM27,13h1v1h-1zM31,13h1v1h-1zM0,14h1v1h-1zM3,14h1v1h-1zM4,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM10,14h1v1h-1zM24,14h1v1h-1zM25,14h1v1h-1zM26,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM1,15h1v1h-1zM2,15h1v1h-1zM3,15h1v1h-1zM5,15h1v1h-1zM8,15h1v1h-1zM11,15h1v1h-1zM24,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM31,15h1v1h-1zM0,16h1v1h-1zM2,16h1v1h-1zM3,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM7,16h1v1h-1zM23,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM28,16h1v1h-1zM29,16h1v1h-1zM31,16h1v1h-1zM1,17h1v1h-1zM2,17h1v1h-1zM4,17h1v1h-1zM10,17h1v1h-1zM11,17h1v1h-1zM22,17h1v1h-1zM24,17h1v1h-1zM26,17h1v1h-1zM27,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM32,17h1v1h-1zM2,18h1v1h-1zM6,18h1v1h-1zM7,18h1v1h-1zM9,18h1v1h-1zM10,18h1v1h-1zM21,18h1v1h-1zM23,18h1v1h-1zM25,18h1v1h-1zM26,18h1v1h-1zM27,18h1v1h-1zM29,18h1v1h-1zM30,18h1v1h-1zM32,18h1v1h-1zM0,19h1v1h-1zM1,19h1v1h-1zM3,19h1v1h-1zM5,19h1v1h-1zM7,19h1v1h-1zM8,19h1v1h-1zM9,19h1v1h-1zM10,19h1v1h-1zM11,19h1v1h-1zM12,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM27,19h1v1h-1zM28,19h1v1h-1zM29,19h1v1h-1zM30,19h1v1h-1zM31,19h1v1h-1zM32,19h1v1h-1zM0,20h1v1h-1zM3,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM12,20h1v1h-1zM24,20h1v1h-1zM25,20h1v1h-1zM27,20h1v1h-1zM29,20h1v1h-1zM32,20h1v1h-1zM0,21h1v1h-1zM1,21h1v1h-1zM2,21h1v1h-1zM4,21h1v1h-1zM7,21h1v1h-1zM8,21h1v1h-1zM13,21h1v1h-1zM16,21h1v1h-1zM18,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM22,21h1v1h-1zM24,21h1v1h-1zM27,21h1v1h-1zM28,21h1v1h-1zM30,21h1v1h-1zM31,21h1v1h-1zM0,22h1v1h-1zM2,22h1v1h-1zM3,22h1v1h-1zM6,22h1v1h-1zM12,22h1v1h-1zM18,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM26,22h1v1h-1zM27,22h1v1h-1zM30,22h1v1h-1zM31,22h1v1h-1zM32,22h1v1h-1zM0,23h1v1h-1zM2,23h1v1h-1zM7,23h1v1h-1zM12,23h1v1h-1zM14,23h1v1h-1zM16,23h1v1h-1zM17,23h1v1h-1zM28,23h1v1h-1zM30,23h1v1h-1zM0,24h1v1h-1zM1,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM12,24h1v1h-1zM13,24h1v1h-1zM15,24h1v1h-1zM17,24h1v1h-1zM19,24h1v1h-1zM20,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM31,24h1v1h-1zM8,25h1v1h-1zM11,25h1v1h-1zM12,25h1v1h-1zM13,25h1v1h-1zM14,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM21,25h1v1h-1zM24,25h1v1h-1zM28,25h1v1h-1zM30,25h1v1h-1zM31,25h1v1h-1zM0,26h1v1h-1zM1,26h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM12,26h1v1h-1zM16,26h1v1h-1zM18,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM29,26h1v1h-1zM30,26h1v1h-1zM0,27h1v1h-1zM6,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM15,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM30,27h1v1h-1zM31,27h1v1h-1zM0,28h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM13,28h1v1h-1zM15,28h1v1h-1zM16,28h1v1h-1zM19,28h1v1h-1zM20,28h1v1h-1zM21,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM31,28h1v1h-1zM0,29h1v1h-1zM2,29h1v1h-1zM3,29h1v1h-1zM4,29h1v1h-1zM6,29h1v1h-1zM8,29h1v1h-1zM9,29h1v1h-1zM11,29h1v1h-1zM12,29h1v1h-1zM13,29h1v1h-1zM15,29h1v1h-1zM17,29h1v1h-1zM18,29h1v1h-1zM20,29h1v1h-1zM21,29h1v1h-1zM22,29h1v1h-1zM23,29h1v1h-1zM25,29h1v1h-1zM27,29h1v1h-1zM31,29h1v1h-1zM0,30h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM6,30h1v1h-1zM11,30h1v1h-1zM13,30h1v1h-1zM15,30h1v1h-1zM18,30h1v1h-1zM20,30h1v1h-1zM21,30h1v1h-1zM22,30h1v1h-1zM28,30h1v1h-1zM29,30h1v1h-1zM31,30h1v1h-1zM32,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM11,31h1v1h-1zM15,31h1v1h-1zM17,31h1v1h-1zM18,31h1v1h-1zM20,31h1v1h-1zM21,31h1v1h-1zM22,31h1v1h-1zM23,31h1v1h-1zM29,31h1v1h-1zM30,31h1v1h-1zM31,31h1v1h-1zM32,31h1v1h-1zM0,32h1v1h-1zM1,32h1v1h-1zM2,32h1v1h-1zM3,32h1v1h-1zM4,32h1v1h-1zM5,32h1v1h-1zM6,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM14,32h1v1h-1zM16,32h1v1h-1zM17,32h1v1h-1zM20,32h1v1h-1zM22,32h1v1h-1zM23,32h1v1h-1zM24,32h1v1h-1zM25,32h1v1h-1zM28,32h1v1h-1z"/>
+          </svg>
+          <div class="sf-qr-avatar" aria-hidden="true">
+            <img src="/assets/images/kapil-pidhwani.jpg" alt="" width="40" height="40" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <p class="sf-text-12 sf-color-secondary sf-qr-caption">Point any phone camera to open Kapil’s links hub or save contact.</p>
+        <div class="sf-qr-actions">
+          <button type="button" class="sf-btn-secondary" data-share-qr="https://kapilpidhwani.in/links/">
+            <span class="sf-text-13" data-share-qr-label>Share link</span>
+          </button>
+          <a href="/links/" class="sf-btn-secondary" data-close-qr>
+            <span class="sf-text-13">Open /links &#8599;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal (Triggered by clicking Search or pressing 'S' / Cmd+K) -->
+  <div class="sf-search-modal" id="search-modal" hidden>
+    <div class="sf-search-backdrop" data-close-search></div>
+    <div class="sf-search-dialog" role="dialog" aria-modal="true" aria-label="Search site">
+      <div class="sf-search-input-row">
+        <span class="sf-search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 0 8 C 0 3.582 3.582 0 8 0 C 12.418 0 16 3.582 16 8 C 16 12.418 12.418 16 8 16 C 3.582 16 0 12.418 0 8 Z" transform="translate(3 3)"/>
+            <path d="M 4.35 4.35 L 0 0" transform="translate(16.65 16.65)"/>
+          </svg>
+        </span>
+        <input type="search" id="search-input" class="sf-search-input" placeholder="Search pages, work, playbooks and actions..." autocomplete="off">
+        <button type="button" class="sf-search-esc" data-close-search>ESC</button>
+      </div>
+      <div class="sf-search-results" id="search-results" role="listbox" aria-label="Search results"></div>
+    </div>
+  </div>
+  <!-- Full-resolution image lightbox (opened by [data-open-lightbox]) -->
+  <div class="sf-search-modal sf-lightbox" id="image-lightbox" hidden>
+    <div class="sf-search-backdrop" data-close-lightbox></div>
+    <div class="sf-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Full resolution image">
+      <button type="button" class="sf-search-esc sf-lightbox-close" data-close-lightbox aria-label="Close">ESC</button>
+      <div class="sf-lightbox-scroll">
+        <img class="sf-lightbox-img" src="" alt="" decoding="async">
+      </div>
+      <p class="sf-lightbox-hint">Pinch or scroll to zoom. Full 2752px master.</p>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/playbook.js" defer></script>
+</body>
+</html>
